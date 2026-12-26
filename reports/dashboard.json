@@ -1,0 +1,953 @@
+{
+  "generated": "2026-12-26T13:02:22+00:00",
+  "regime": {
+    "regime": "mixed",
+    "confidence": 0.5,
+    "breadth_12m": 0.667,
+    "avg_corr_12m": 0.047,
+    "eq_ret_12": 0.1816,
+    "eq_vol_12": 0.215
+  },
+  "latest": {
+    "as_of": "2026-10",
+    "regime": {
+      "regime": "mixed",
+      "confidence": 0.5,
+      "breadth_12m": 0.667,
+      "avg_corr_12m": 0.047,
+      "eq_ret_12": 0.1816,
+      "eq_vol_12": 0.215
+    },
+    "weights": {
+      "commodity": 0.1,
+      "stocks": 0.1,
+      "crypto": 0.1
+    },
+    "cash": 0.7,
+    "sleeves": {
+      "commodity": {
+        "weight": 0.1,
+        "delta": 0.0,
+        "ret_12": 0.4423,
+        "vol_12": 0.2742,
+        "drawdown_12": -0.1787
+      },
+      "stocks": {
+        "weight": 0.1,
+        "delta": 0.0,
+        "ret_12": 0.3263,
+        "vol_12": 0.5005,
+        "drawdown_12": -0.2661
+      },
+      "crypto": {
+        "weight": 0.1,
+        "delta": 0.0,
+        "ret_12": -0.2421,
+        "vol_12": 0.2378,
+        "drawdown_12": -0.2421
+      }
+    },
+    "reason": "mixed (confidence 0.50): trend breadth 0.67, avg corr 0.05, equal-weight 12m return +18.2%, vol 21.5%"
+  },
+  "risk_overlay": {
+    "budget": {
+      "target_vol": "15%",
+      "crypto_cap": "10%",
+      "max_drawdown_budget": "-20% test",
+      "cost_bps": "25 bps/side",
+      "max_gross": "100%"
+    },
+    "checks": [
+      {
+        "name": "Crypto sleeve cap \u2264 10%",
+        "value": "10.0%",
+        "limit": "10.0%",
+        "status": "pass"
+      },
+      {
+        "name": "Gross exposure \u2264 100%",
+        "value": "30.0%",
+        "limit": "100%",
+        "status": "pass"
+      },
+      {
+        "name": "Model test drawdown budget",
+        "value": "-10.9%",
+        "limit": "\u2265 -20.0%",
+        "status": "pass"
+      },
+      {
+        "name": "Paper ledger reconciliation",
+        "value": "all OK",
+        "limit": "0 errors",
+        "status": "pass"
+      },
+      {
+        "name": "Paper kill-switch (nav \u2265 0.85)",
+        "value": "no breach",
+        "limit": "nav \u2265 0.85",
+        "status": "pass"
+      }
+    ],
+    "alerts": [],
+    "ok": true
+  },
+  "risk_engine": {
+    "limits": {
+      "target_vol": 0.15,
+      "max_drawdown_budget": 0.2,
+      "cvar_limit": 0.08,
+      "max_sleeve_weight": 0.4,
+      "crypto_cap": 0.1,
+      "max_gross": 1.0,
+      "max_participation": 0.01,
+      "capital_usd": 100000000.0
+    },
+    "liquidity_capacity_usd": {
+      "commodity": 4880842425.0,
+      "stocks": 312067717457.0,
+      "crypto": 2436885335.0
+    },
+    "results": {
+      "mappo_full": {
+        "raw": {
+          "total_return": 1.7971637057262035,
+          "cagr": 0.13422743815742888,
+          "vol": 0.15865088181947587,
+          "sharpe": 0.8752965442791473,
+          "sortino": 1.595684116295699,
+          "max_drawdown": -0.13252630835300816,
+          "calmar": 1.0128361668378285,
+          "win_rate": 0.6020408163265306,
+          "profit_factor": 2.0165802973770135,
+          "cvar5_daily": -0.08837094088266703,
+          "turnover_per_year": 3.1913490646536706
+        },
+        "managed": {
+          "total_return": 1.4890682829108588,
+          "cagr": 0.11813515792730045,
+          "vol": 0.12043768525289182,
+          "sharpe": 0.9898018091314157,
+          "sortino": 2.019078142849919,
+          "max_drawdown": -0.08706610627356492,
+          "calmar": 1.35684439081398,
+          "win_rate": 0.6020408163265306,
+          "profit_factor": 2.2050861745256443,
+          "cvar5_daily": -0.055601692425160686,
+          "turnover_per_year": 2.111941156994662
+        },
+        "interventions": {
+          "position_cap": 44,
+          "drawdown_budget": 10,
+          "vol_target": 25,
+          "cvar_cap": 12
+        }
+      },
+      "mappo_test": {
+        "raw": {
+          "total_return": 0.6544178171151864,
+          "cagr": 0.19445252705282234,
+          "vol": 0.16602153589994142,
+          "sharpe": 1.1550019576012291,
+          "sortino": 2.919979933540076,
+          "max_drawdown": -0.10880161225433416,
+          "calmar": 1.7872210073346249,
+          "win_rate": 0.6176470588235294,
+          "profit_factor": 2.832408796229464,
+          "cvar5_daily": -0.059957886059577345,
+          "turnover_per_year": 2.7902779328050005
+        },
+        "managed": {
+          "total_return": 0.5887701564884624,
+          "cagr": 0.17750492371046644,
+          "vol": 0.12991407069238478,
+          "sharpe": 1.327132781515345,
+          "sortino": 3.6833927217591187,
+          "max_drawdown": -0.06324607381577918,
+          "calmar": 2.8065761714710735,
+          "win_rate": 0.6176470588235294,
+          "profit_factor": 3.0130248959681474,
+          "cvar5_daily": -0.03468221278916704,
+          "turnover_per_year": 2.1297197922116555
+        },
+        "interventions": {
+          "position_cap": 44,
+          "drawdown_budget": 10,
+          "vol_target": 25,
+          "cvar_cap": 12
+        }
+      },
+      "mappo_latest": {
+        "date": "2026-10",
+        "raw_weights": {
+          "commodity": 0.1,
+          "stocks": 0.1,
+          "crypto": 0.1
+        },
+        "final_weights": {
+          "commodity": 0.1,
+          "stocks": 0.1,
+          "crypto": 0.1
+        },
+        "gross": 0.3,
+        "reasons": [
+          "No allocation change: guardrails and signals unchanged"
+        ],
+        "interventions": [],
+        "recent_reasons": [
+          {
+            "date": "2026-04",
+            "reasons": [
+              "stocks added +20% to 25%: 12m trend +70% supportive; vol 28%; risk_on regime"
+            ]
+          },
+          {
+            "date": "2026-05",
+            "reasons": [
+              "commodity added +35% to 40%: 12m trend +147% supportive; vol 19%; mixed regime",
+              "stocks trimmed -15% to 10%: 12m trend still +85% (trim); vol rose 28%\u219230%; mixed regime"
+            ]
+          },
+          {
+            "date": "2026-06",
+            "reasons": [
+              "commodity trimmed -35% to 5%: 12m trend still +90% (trim); vol rose 19%\u219225%; mixed regime",
+              "stocks trimmed -5% to 5%: 12m trend still +96% (trim); vol rose 30%\u219230%; mixed regime"
+            ]
+          },
+          {
+            "date": "2026-07",
+            "reasons": [
+              "commodity added +23% to 28%: 12m trend +89% supportive; vol 25%; mixed regime",
+              "stocks added +23% to 28%: 12m trend +47% supportive; vol 43%; mixed regime",
+              "crypto trimmed -1% to 9%: 12m trend -24% weak; vol 25%; 12m drawdown -28%; mixed regime"
+            ]
+          },
+          {
+            "date": "2026-08",
+            "reasons": [
+              "commodity trimmed -18% to 10%: 12m trend still +81% (trim); vol rose 25%\u219226%; mixed regime",
+              "stocks trimmed -18% to 10%: 12m trend still +61% (trim); vol 43%; 12m drawdown -21%; mixed regime",
+              "crypto added +1% to 10%: 12m trend -28% weak but raw model added; vol fell 25%\u219224%; mixed regime"
+            ]
+          }
+        ]
+      },
+      "mappo_recent_reasons": [
+        {
+          "date": "2026-04",
+          "reasons": [
+            "stocks added +20% to 25%: 12m trend +70% supportive; vol 28%; risk_on regime"
+          ]
+        },
+        {
+          "date": "2026-05",
+          "reasons": [
+            "commodity added +35% to 40%: 12m trend +147% supportive; vol 19%; mixed regime",
+            "stocks trimmed -15% to 10%: 12m trend still +85% (trim); vol rose 28%\u219230%; mixed regime"
+          ]
+        },
+        {
+          "date": "2026-06",
+          "reasons": [
+            "commodity trimmed -35% to 5%: 12m trend still +90% (trim); vol rose 19%\u219225%; mixed regime",
+            "stocks trimmed -5% to 5%: 12m trend still +96% (trim); vol rose 30%\u219230%; mixed regime"
+          ]
+        },
+        {
+          "date": "2026-07",
+          "reasons": [
+            "commodity added +23% to 28%: 12m trend +89% supportive; vol 25%; mixed regime",
+            "stocks added +23% to 28%: 12m trend +47% supportive; vol 43%; mixed regime",
+            "crypto trimmed -1% to 9%: 12m trend -24% weak; vol 25%; 12m drawdown -28%; mixed regime"
+          ]
+        },
+        {
+          "date": "2026-08",
+          "reasons": [
+            "commodity trimmed -18% to 10%: 12m trend still +81% (trim); vol rose 25%\u219226%; mixed regime",
+            "stocks trimmed -18% to 10%: 12m trend still +61% (trim); vol 43%; 12m drawdown -21%; mixed regime",
+            "crypto added +1% to 10%: 12m trend -28% weak but raw model added; vol fell 25%\u219224%; mixed regime"
+          ]
+        }
+      ],
+      "mappo_liquidity": {
+        "commodity": 4880.8,
+        "stocks": 312067.7,
+        "crypto": 2436.9
+      },
+      "teacher_full": {
+        "raw": {
+          "total_return": 3.458866354558481,
+          "cagr": 0.2054607019459589,
+          "vol": 0.19052564604973282,
+          "sharpe": 1.0790422910167237,
+          "sortino": 2.3518060030522654,
+          "max_drawdown": -0.18133827572392647,
+          "calmar": 1.1330244600911334,
+          "win_rate": 0.59375,
+          "profit_factor": 2.4035938827946226,
+          "cvar5_daily": -0.08361994391336325,
+          "turnover_per_year": 1.5356174549659776
+        },
+        "managed": {
+          "total_return": 2.8679872293624444,
+          "cagr": 0.18422882778276284,
+          "vol": 0.1533403897612456,
+          "sharpe": 1.1842361839201965,
+          "sortino": 2.5640124271091334,
+          "max_drawdown": -0.15362949715178276,
+          "calmar": 1.1991761425916052,
+          "win_rate": 0.6145833333333334,
+          "profit_factor": 2.5584929835821346,
+          "cvar5_daily": -0.06747229991248538,
+          "turnover_per_year": 1.0494666304694857
+        },
+        "interventions": {
+          "liquidity_cap": 32,
+          "crypto_cap": 65,
+          "drawdown_budget": 5,
+          "position_cap": 33,
+          "cvar_cap": 15,
+          "vol_target": 3
+        }
+      },
+      "teacher_test": {
+        "raw": {
+          "total_return": 1.2771671949772792,
+          "cagr": 0.3370245542111088,
+          "vol": 0.19768532774116798,
+          "sharpe": 1.5782376786360006,
+          "sortino": 4.675546692231655,
+          "max_drawdown": -0.13749357823826835,
+          "calmar": 2.45120214725276,
+          "win_rate": 0.6470588235294118,
+          "profit_factor": 3.7044969914796013,
+          "cvar5_daily": -0.05831645599839398,
+          "turnover_per_year": 0.7454082926134014
+        },
+        "managed": {
+          "total_return": 1.2392893130907354,
+          "cagr": 0.3291325948523034,
+          "vol": 0.18785161087147487,
+          "sharpe": 1.6202808328024707,
+          "sortino": 4.286938594379371,
+          "max_drawdown": -0.15362949715178253,
+          "calmar": 2.1423789113045633,
+          "win_rate": 0.6764705882352942,
+          "profit_factor": 3.6947504067902655,
+          "cvar5_daily": -0.06384243478611262,
+          "turnover_per_year": 0.9137277428802264
+        },
+        "interventions": {
+          "liquidity_cap": 32,
+          "crypto_cap": 65,
+          "drawdown_budget": 5,
+          "position_cap": 33,
+          "cvar_cap": 15,
+          "vol_target": 3
+        }
+      }
+    },
+    "intervention_counts": {
+      "position_cap": 44,
+      "drawdown_budget": 10,
+      "vol_target": 25,
+      "cvar_cap": 12
+    },
+    "latest": {
+      "date": "2026-10",
+      "raw_weights": {
+        "commodity": 0.1,
+        "stocks": 0.1,
+        "crypto": 0.1
+      },
+      "final_weights": {
+        "commodity": 0.1,
+        "stocks": 0.1,
+        "crypto": 0.1
+      },
+      "gross": 0.3,
+      "reasons": [
+        "No allocation change: guardrails and signals unchanged"
+      ],
+      "interventions": [],
+      "recent_reasons": [
+        {
+          "date": "2026-04",
+          "reasons": [
+            "stocks added +20% to 25%: 12m trend +70% supportive; vol 28%; risk_on regime"
+          ]
+        },
+        {
+          "date": "2026-05",
+          "reasons": [
+            "commodity added +35% to 40%: 12m trend +147% supportive; vol 19%; mixed regime",
+            "stocks trimmed -15% to 10%: 12m trend still +85% (trim); vol rose 28%\u219230%; mixed regime"
+          ]
+        },
+        {
+          "date": "2026-06",
+          "reasons": [
+            "commodity trimmed -35% to 5%: 12m trend still +90% (trim); vol rose 19%\u219225%; mixed regime",
+            "stocks trimmed -5% to 5%: 12m trend still +96% (trim); vol rose 30%\u219230%; mixed regime"
+          ]
+        },
+        {
+          "date": "2026-07",
+          "reasons": [
+            "commodity added +23% to 28%: 12m trend +89% supportive; vol 25%; mixed regime",
+            "stocks added +23% to 28%: 12m trend +47% supportive; vol 43%; mixed regime",
+            "crypto trimmed -1% to 9%: 12m trend -24% weak; vol 25%; 12m drawdown -28%; mixed regime"
+          ]
+        },
+        {
+          "date": "2026-08",
+          "reasons": [
+            "commodity trimmed -18% to 10%: 12m trend still +81% (trim); vol rose 25%\u219226%; mixed regime",
+            "stocks trimmed -18% to 10%: 12m trend still +61% (trim); vol 43%; 12m drawdown -21%; mixed regime",
+            "crypto added +1% to 10%: 12m trend -28% weak but raw model added; vol fell 25%\u219224%; mixed regime"
+          ]
+        }
+      ]
+    }
+  },
+  "audit": {
+    "survivorship_bias_detected": true,
+    "bias_gap_cagr": 0.2346,
+    "member_month_coverage_pct": 94.81,
+    "headline": "Current S&P 500 top20 36.5% CAGR collapses to 13.0% point-in-time (23.5pp gap); the oversized equity momentum result is rejected.",
+    "gates": [
+      {
+        "gate": "Point-in-time universe",
+        "result": "FAIL",
+        "detail": "survivor top20 36.5% \u2192 PIT 13.0% (23.5pp gap); current-constituent momentum rejected"
+      },
+      {
+        "gate": "Cost stress (100 bps)",
+        "result": "PASS",
+        "detail": "commodity 17.47% CAGR / 0.79 Sharpe; allocator includes 25 bps"
+      },
+      {
+        "gate": "Random subset/window stress",
+        "result": "PASS",
+        "detail": "80 sims: median 20.1% CAGR, 99% positive, 80% beat buy-hold Sharpe"
+      },
+      {
+        "gate": "Unseen names/time",
+        "result": "FAIL",
+        "detail": "PIT ranker fails US80 midcaps (7.5% vs EW 18.1%); UK21 only partial pass"
+      },
+      {
+        "gate": "Forward paper",
+        "result": "PENDING",
+        "detail": "commodity active/empty, MAPPO research-only, equity paused"
+      }
+    ],
+    "graveyard": [
+      {
+        "strategy": "PIT S&P 500 momentum top20",
+        "failure": "Current-constituent edge collapses under historical membership; paused.",
+        "evidence": "survivor 36.5% vs PIT 13.0% \u00b7 PIT Sharpe 0.58",
+        "badges": [
+          "survivorship bias caught",
+          "PIT tested"
+        ]
+      },
+      {
+        "strategy": "US300 stock momentum / ranker",
+        "failure": "Do not promote; PIT retrain did not beat simple EW on unseen midcaps.",
+        "evidence": "old US300 ranker test 36% CAGR but biased universe",
+        "badges": [
+          "survivorship bias",
+          "PIT failed"
+        ]
+      },
+      {
+        "strategy": "Meta allocator (learned blend)",
+        "failure": "Did not beat simple static blends; removed from paper.",
+        "evidence": "test 32% CAGR vs 50/50 47%",
+        "badges": [
+          "cost tested",
+          "failed baseline"
+        ]
+      },
+      {
+        "strategy": "Volatility ETPs",
+        "failure": "Structural decay; do not trade with momentum rules.",
+        "evidence": "EW -24% CAGR / -95% DD",
+        "badges": [
+          "negative carry",
+          "extreme DD"
+        ]
+      },
+      {
+        "strategy": "Crypto monthly momentum / 12m trend",
+        "failure": "Not a core return engine; capped at 10% inside allocator by default.",
+        "evidence": "6-major EW Sharpe 0.77 / -69% DD",
+        "badges": [
+          "high volatility",
+          "cap 10%"
+        ]
+      },
+      {
+        "strategy": "Bonds 4-sleeve inverse-vol",
+        "failure": "Low-vol bonds dominated inverse-vol weights; static mix only.",
+        "evidence": "4-sleeve inverse-vol ~10.5% CAGR / 0.94 Sharpe",
+        "badges": [
+          "crowding",
+          "low return"
+        ]
+      }
+    ],
+    "rejected_count": 6,
+    "accepted_paper": [
+      "Commodity breakout 24m"
+    ]
+  },
+  "paper_ledgers": [
+    {
+      "ledger": "ledger",
+      "nav": 1.0,
+      "positions": 0,
+      "excess_vs_spy": 0.00146835,
+      "reconciliation_ok": true,
+      "as_of": "2026-12-23"
+    },
+    {
+      "ledger": "pit_inverse_vol_ledger",
+      "nav": 1.0,
+      "positions": 0,
+      "excess_vs_spy": null,
+      "reconciliation_ok": true,
+      "as_of": null
+    },
+    {
+      "ledger": "pit_static50_ledger",
+      "nav": 1.0,
+      "positions": 0,
+      "excess_vs_spy": null,
+      "reconciliation_ok": true,
+      "as_of": null
+    },
+    {
+      "ledger": "stock_momentum_ledger",
+      "nav": 0.9652018,
+      "positions": 12,
+      "excess_vs_spy": -0.0309108,
+      "reconciliation_ok": true,
+      "as_of": "2026-12-23"
+    },
+    {
+      "ledger": "stock_momentum_us300_ranker_ledger",
+      "nav": 1.0,
+      "positions": 0,
+      "excess_vs_spy": null,
+      "reconciliation_ok": true,
+      "as_of": null
+    },
+    {
+      "ledger": "stock_momentum_us300_top20_ledger",
+      "nav": 1.0,
+      "positions": 0,
+      "excess_vs_spy": null,
+      "reconciliation_ok": true,
+      "as_of": null
+    }
+  ],
+  "monthly_run": {
+    "as_of": "2026-12-24",
+    "commands": [
+      {
+        "name": "commodity_rebalance",
+        "returncode": 0,
+        "stdout": "strategy=breakout target_vol=0.2 max_gross=2.0\nas_of=2026-12-24 completed_through=2026-11-02\ntarget gross=0.000 positions=0/17\ntarget weights:\nfilled signal=2026-11-02 at 2026-12-01 open turnover=0.000 cost=25.0bps\npaper equity=1.0000 nav=1.0000 fills=1 ledger=/Users/kalvinyu/Dev/attempts/ai/rps-market/data/market/paper/ledger.json",
+        "stderr": ""
+      },
+      {
+        "name": "daily_marks",
+        "returncode": 0,
+        "stdout": "ledger                                     nav=1.0000 pos= 0 recon=OK ret=+0.00% SPY=-0.15% excess=+0.15%\nstock_momentum_ledger                      nav=0.9652 pos=12 recon=OK ret=-3.24% SPY=-0.15% excess=-3.09%\nstock_momentum_us300_ranker_ledger         nav=1.0000 pos= 0 recon=OK\nstock_momentum_us300_top20_ledger          nav=1.0000 pos= 0 recon=OK",
+        "stderr": ""
+      }
+    ]
+  },
+  "strategies": [
+    {
+      "name": "Commodity breakout 24m",
+      "status": "active_paper",
+      "badges": [
+        "cost stressed",
+        "random stress",
+        "FRED 1997+",
+        "20 futures cross-check",
+        "forward paper"
+      ],
+      "metrics": "CAGR 29.4% \u00b7 Sharpe 1.22 \u00b7 DD -22.6%",
+      "note": "17 ETFs, next-open, 25 bps; 20-futures panel confirms edge; unified artifact active; residual ETF/roll risk."
+    },
+    {
+      "name": "PIT S&P 500 momentum top20",
+      "status": "rejected",
+      "badges": [
+        "survivorship bias caught",
+        "PIT tested"
+      ],
+      "metrics": "survivor 36.5% vs PIT 13.0% \u00b7 PIT Sharpe 0.58",
+      "note": "Current-constituent edge collapses under historical membership; paused."
+    },
+    {
+      "name": "MAPPO market allocator (10% crypto cap)",
+      "status": "research",
+      "badges": [
+        "MAPPO",
+        "walk-forward",
+        "10% crypto cap",
+        "explainable"
+      ],
+      "metrics": "full 13.4% / Sh 0.88; test 19.4% / Sh 1.16",
+      "note": "BC+MAPPO; teacher test 32.3% / Sh 1.51. Not promoted yet."
+    },
+    {
+      "name": "Inverse-vol 15% 3-sleeve + 10% crypto cap",
+      "status": "research",
+      "badges": [
+        "walk-forward",
+        "cost stressed",
+        "crypto cap 10%"
+      ],
+      "metrics": "teacher test 32.3% / Sh 1.51",
+      "note": "Simple benchmark remains competitive; default crypto capped at 10%."
+    },
+    {
+      "name": "US300 stock momentum / ranker",
+      "status": "rejected",
+      "badges": [
+        "survivorship bias",
+        "PIT failed"
+      ],
+      "metrics": "old US300 ranker test 36% CAGR but biased universe",
+      "note": "Do not promote; PIT retrain did not beat simple EW on unseen midcaps."
+    },
+    {
+      "name": "Meta allocator (learned blend)",
+      "status": "rejected",
+      "badges": [
+        "cost tested",
+        "failed baseline"
+      ],
+      "metrics": "test 32% CAGR vs 50/50 47%",
+      "note": "Did not beat simple static blends; removed from paper."
+    },
+    {
+      "name": "Volatility ETPs",
+      "status": "rejected",
+      "badges": [
+        "negative carry",
+        "extreme DD"
+      ],
+      "metrics": "EW -24% CAGR / -95% DD",
+      "note": "Structural decay; do not trade with momentum rules."
+    },
+    {
+      "name": "Crypto monthly momentum / 12m trend",
+      "status": "rejected",
+      "badges": [
+        "high volatility",
+        "cap 10%"
+      ],
+      "metrics": "6-major EW Sharpe 0.77 / -69% DD",
+      "note": "Not a core return engine; capped at 10% inside allocator by default."
+    },
+    {
+      "name": "Bonds 4-sleeve inverse-vol",
+      "status": "rejected",
+      "badges": [
+        "crowding",
+        "low return"
+      ],
+      "metrics": "4-sleeve inverse-vol ~10.5% CAGR / 0.94 Sharpe",
+      "note": "Low-vol bonds dominated inverse-vol weights; static mix only."
+    },
+    {
+      "name": "Trending microcaps (Phantom-style)",
+      "status": "research",
+      "badges": [
+        "forward archive only",
+        "no backtest",
+        "high rug risk"
+      ],
+      "metrics": "1 snapshot captured \u00b7 top 10 tokens",
+      "note": "Snapshot collector running; paper-only after archive grows."
+    }
+  ],
+  "headline_metrics": {
+    "commodity": {
+      "total_return": 4.820648,
+      "cagr": 0.294038,
+      "vol": 0.235699,
+      "sharpe": 1.217025,
+      "sortino": 2.63858,
+      "max_drawdown": -0.226182,
+      "calmar": 1.300004,
+      "win_rate": 0.560976,
+      "profit_factor": 2.839154,
+      "cvar5_daily": -0.103829,
+      "avg_exposure": 1.096773,
+      "turnover_per_year": 13.015402
+    },
+    "mappo_full": {
+      "total_return": 1.7971637057262035,
+      "cagr": 0.13422743815742888,
+      "vol": 0.15865088181947587,
+      "sharpe": 0.8752965442791473,
+      "sortino": 1.595684116295699,
+      "max_drawdown": -0.13252630835300816,
+      "calmar": 1.0128361668378285,
+      "win_rate": 0.6020408163265306,
+      "profit_factor": 2.0165802973770135,
+      "cvar5_daily": -0.08837094088266703,
+      "avg_exposure": 0.6576530612244899,
+      "turnover_per_year": 3.1913490646536706
+    },
+    "mappo_test": {
+      "total_return": 0.6544178171151864,
+      "cagr": 0.19445252705282234,
+      "vol": 0.16602153589994142,
+      "sharpe": 1.1550019576012291,
+      "sortino": 2.919979933540076,
+      "max_drawdown": -0.10880161225433416,
+      "calmar": 1.7872210073346249,
+      "win_rate": 0.6176470588235294,
+      "profit_factor": 2.832408796229464,
+      "cvar5_daily": -0.059957886059577345,
+      "avg_exposure": 0.5044117647058824,
+      "turnover_per_year": 2.7902779328050005
+    },
+    "teacher_test": {
+      "total_return": 1.2085987954763069,
+      "cagr": 0.32267455590550487,
+      "vol": 0.19972355461908617,
+      "sharpe": 1.5098351259782112,
+      "sortino": 3.700146303849673,
+      "max_drawdown": -0.18579999214192755,
+      "calmar": 1.7366769082477818,
+      "win_rate": 0.6764705882352942,
+      "profit_factor": 3.3223043577522717,
+      "cvar5_daily": -0.07546415142421435,
+      "avg_exposure": 0.8038893846862801,
+      "turnover_per_year": 0.6644216783711637
+    },
+    "pit_top20": {
+      "total_return": 1.749245,
+      "cagr": 0.130415,
+      "vol": 0.27893,
+      "sharpe": 0.582357,
+      "sortino": 0.88816,
+      "max_drawdown": -0.35481,
+      "calmar": 0.367563,
+      "win_rate": 0.59596,
+      "profit_factor": 1.5566,
+      "cvar5_daily": -0.188666,
+      "avg_exposure": 1.0,
+      "turnover_per_year": 7.284848
+    }
+  },
+  "analyst": {
+    "generated": "2026-12-26T13:02:22+00:00",
+    "tldr": [
+      "mixed regime at 0.50 confidence; book commodity 10% / stocks 10% / crypto 10% / cash 70%.",
+      "No sleeve weight changed this month.",
+      "Risk overlay OK; guardrail interventions {'position_cap': 44, 'drawdown_budget': 10, 'vol_target': 25, 'cvar_cap': 12}.",
+      "Self-audit caught survivorship bias: Current S&P 500 top20 36.5% CAGR collapses to 13.0% point-in-time (23.5pp gap); the oversized equity momentum result is rejected."
+    ],
+    "regime": {
+      "regime": "mixed",
+      "confidence": 0.5,
+      "breadth_12m": 0.667,
+      "avg_corr_12m": 0.047,
+      "eq_ret_12": 0.1816,
+      "eq_vol_12": 0.215
+    },
+    "weights": {
+      "commodity": 0.1,
+      "stocks": 0.1,
+      "crypto": 0.1
+    },
+    "cash": 0.7,
+    "position_changes": [
+      "No sleeve weight changed this month."
+    ],
+    "position_changes_text": "No sleeve weight changed this month.",
+    "recent_trade_reasons": [
+      {
+        "date": "2026-04",
+        "reasons": [
+          "stocks added +20% to 25%: 12m trend +70% supportive; vol 28%; risk_on regime"
+        ]
+      },
+      {
+        "date": "2026-05",
+        "reasons": [
+          "commodity added +35% to 40%: 12m trend +147% supportive; vol 19%; mixed regime",
+          "stocks trimmed -15% to 10%: 12m trend still +85% (trim); vol rose 28%\u219230%; mixed regime"
+        ]
+      },
+      {
+        "date": "2026-06",
+        "reasons": [
+          "commodity trimmed -35% to 5%: 12m trend still +90% (trim); vol rose 19%\u219225%; mixed regime",
+          "stocks trimmed -5% to 5%: 12m trend still +96% (trim); vol rose 30%\u219230%; mixed regime"
+        ]
+      },
+      {
+        "date": "2026-07",
+        "reasons": [
+          "commodity added +23% to 28%: 12m trend +89% supportive; vol 25%; mixed regime",
+          "stocks added +23% to 28%: 12m trend +47% supportive; vol 43%; mixed regime",
+          "crypto trimmed -1% to 9%: 12m trend -24% weak; vol 25%; 12m drawdown -28%; mixed regime"
+        ]
+      },
+      {
+        "date": "2026-08",
+        "reasons": [
+          "commodity trimmed -18% to 10%: 12m trend still +81% (trim); vol rose 25%\u219226%; mixed regime",
+          "stocks trimmed -18% to 10%: 12m trend still +61% (trim); vol 43%; 12m drawdown -21%; mixed regime",
+          "crypto added +1% to 10%: 12m trend -28% weak but raw model added; vol fell 25%\u219224%; mixed regime"
+        ]
+      }
+    ],
+    "anomalies": [
+      {
+        "severity": "info",
+        "code": "crypto_cap_binding",
+        "text": "Crypto is at the 10% guardrail cap; further crypto signal is blocked/redistributed."
+      },
+      {
+        "severity": "warn",
+        "code": "high_cash",
+        "text": "Cash is 70% \u2014 the model is defensive; check whether that matches the regime."
+      },
+      {
+        "severity": "info",
+        "code": "low_regime_confidence",
+        "text": "Regime confidence is low (0.50); allocations are mixed/defensive."
+      },
+      {
+        "severity": "warn",
+        "code": "stale_signal",
+        "text": "Latest evaluated weight row is 2026-10 (2 months behind current month); refresh caches/monthly run."
+      },
+      {
+        "severity": "info",
+        "code": "model_lags_teacher",
+        "text": "MAPPO test CAGR 19.4% trails capped teacher 32.3%; keep research-only."
+      },
+      {
+        "severity": "info",
+        "code": "survivorship_bias_detected",
+        "text": "Current S&P 500 top20 36.5% CAGR collapses to 13.0% point-in-time (23.5pp gap); the oversized equity momentum result is rejected."
+      }
+    ],
+    "guardrail_interventions": {
+      "position_cap": 44,
+      "drawdown_budget": 10,
+      "vol_target": 25,
+      "cvar_cap": 12
+    },
+    "risk_ok": true,
+    "audit": {
+      "survivorship_bias_detected": true,
+      "bias_gap_cagr": 0.2346,
+      "member_month_coverage_pct": 94.81,
+      "headline": "Current S&P 500 top20 36.5% CAGR collapses to 13.0% point-in-time (23.5pp gap); the oversized equity momentum result is rejected.",
+      "gates": [
+        {
+          "gate": "Point-in-time universe",
+          "result": "FAIL",
+          "detail": "survivor top20 36.5% \u2192 PIT 13.0% (23.5pp gap); current-constituent momentum rejected"
+        },
+        {
+          "gate": "Cost stress (100 bps)",
+          "result": "PASS",
+          "detail": "commodity 17.47% CAGR / 0.79 Sharpe; allocator includes 25 bps"
+        },
+        {
+          "gate": "Random subset/window stress",
+          "result": "PASS",
+          "detail": "80 sims: median 20.1% CAGR, 99% positive, 80% beat buy-hold Sharpe"
+        },
+        {
+          "gate": "Unseen names/time",
+          "result": "FAIL",
+          "detail": "PIT ranker fails US80 midcaps (7.5% vs EW 18.1%); UK21 only partial pass"
+        },
+        {
+          "gate": "Forward paper",
+          "result": "PENDING",
+          "detail": "commodity active/empty, MAPPO research-only, equity paused"
+        }
+      ],
+      "graveyard": [
+        {
+          "strategy": "PIT S&P 500 momentum top20",
+          "failure": "Current-constituent edge collapses under historical membership; paused.",
+          "evidence": "survivor 36.5% vs PIT 13.0% \u00b7 PIT Sharpe 0.58",
+          "badges": [
+            "survivorship bias caught",
+            "PIT tested"
+          ]
+        },
+        {
+          "strategy": "US300 stock momentum / ranker",
+          "failure": "Do not promote; PIT retrain did not beat simple EW on unseen midcaps.",
+          "evidence": "old US300 ranker test 36% CAGR but biased universe",
+          "badges": [
+            "survivorship bias",
+            "PIT failed"
+          ]
+        },
+        {
+          "strategy": "Meta allocator (learned blend)",
+          "failure": "Did not beat simple static blends; removed from paper.",
+          "evidence": "test 32% CAGR vs 50/50 47%",
+          "badges": [
+            "cost tested",
+            "failed baseline"
+          ]
+        },
+        {
+          "strategy": "Volatility ETPs",
+          "failure": "Structural decay; do not trade with momentum rules.",
+          "evidence": "EW -24% CAGR / -95% DD",
+          "badges": [
+            "negative carry",
+            "extreme DD"
+          ]
+        },
+        {
+          "strategy": "Crypto monthly momentum / 12m trend",
+          "failure": "Not a core return engine; capped at 10% inside allocator by default.",
+          "evidence": "6-major EW Sharpe 0.77 / -69% DD",
+          "badges": [
+            "high volatility",
+            "cap 10%"
+          ]
+        },
+        {
+          "strategy": "Bonds 4-sleeve inverse-vol",
+          "failure": "Low-vol bonds dominated inverse-vol weights; static mix only.",
+          "evidence": "4-sleeve inverse-vol ~10.5% CAGR / 0.94 Sharpe",
+          "badges": [
+            "crowding",
+            "low return"
+          ]
+        }
+      ],
+      "rejected_count": 6,
+      "accepted_paper": [
+        "Commodity breakout 24m"
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RPS Market Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0f14;--card:#121922;--line:#22303d;
+--text:#e6edf3;--muted:#8b9bab;--green:#58d68d;--red:#ff6b6b;--amber:#f5c451;
+--blue:#6cb6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);
+font:15px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+main{max-width:1180px;margin:0 auto;padding:32px 20px 60px}
+header{display:flex;justify-content:space-between;gap:20px;align-items:end;
+border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:24px}
+h1{font-size:28px;margin:0;letter-spacing:-.5px}h2{font-size:18px;margin:34px 0 12px}
+.sub{color:var(--muted);font-size:13px}.status{font-size:13px;padding:6px 10px;
+border:1px solid var(--line);border-radius:999px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.08em;
+color:var(--muted);font-weight:600}
+.big{font-size:26px;font-weight:700}.muted{color:var(--muted);font-size:12px}
+.weights{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.weight{background:#0e141c;border:1px solid var(--line);border-radius:10px;padding:10px}
+.weight span{display:block;color:var(--muted);font-size:11px;text-transform:uppercase}
+.weight strong{font-size:20px}.cash{border-color:#3a4b5c}
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.check{border:1px solid var(--line);border-left:4px solid var(--green);background:var(--card);
+border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.check.fail{border-left-color:var(--red)}.check strong{font-size:12px}
+.check span{font-size:13px}.check em{font-style:normal;font-weight:700}
+.check small{color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);
+border-radius:12px;overflow:hidden}th,td{padding:10px 12px;border-bottom:1px solid var(--line);
+text-align:left;vertical-align:top;font-size:13px}th{color:var(--muted);font-size:11px;
+text-transform:uppercase;letter-spacing:.06em}tr:last-child td{border-bottom:0}
+.pill,.badge{display:inline-block;padding:2px 7px;border-radius:999px;font-size:11px;
+border:1px solid var(--line);margin:2px 3px 2px 0;white-space:nowrap}
+.pill.active_paper{background:rgba(88,214,141,.14);color:var(--green);border-color:rgba(88,214,141,.4)}
+.pill.research{background:rgba(108,182,255,.14);color:var(--blue);border-color:rgba(108,182,255,.4)}
+.pill.rejected{background:rgba(255,107,107,.12);color:var(--red);border-color:rgba(255,107,107,.35)}
+.badge{color:var(--muted)}.alert{color:var(--red)}.ok{color:var(--green)}
+footer{margin-top:40px;color:var(--muted);font-size:12px}
+</style></head><body><main>
+<header><div><h1>RPS Market Lab</h1>
+<div class="sub">Self-auditing regime-aware allocator · research &amp; paper only</div></div>
+<div class="status ok">Risk overlay:
+OK · 2026-12-26T13:02:22+00:00</div></header>
+<section class="grid">
+<div class="card"><h3>Regime</h3><div class="big">mixed</div>
+<div class="muted">confidence 0.5 · breadth
+0.667 · avg corr 0.047</div></div>
+<div class="card"><h3>Latest model book</h3><div class="weights"><div class="weight"><span>commodity</span><strong>10%</strong></div><div class="weight"><span>stocks</span><strong>10%</strong></div><div class="weight"><span>crypto</span><strong>10%</strong></div><div class="weight cash"><span>cash</span><strong>70%</strong></div></div></div>
+<div class="card"><h3>Model test 2024-26</h3><div class="big">19.4%</div>
+<div class="muted">Sharpe 1.16 ·
+DD -10.9% · crypto capped 10%</div></div>
+<div class="card"><h3>Why</h3><div class="muted">mixed (confidence 0.50): trend breadth 0.67, avg corr 0.05, equal-weight 12m return +18.2%, vol 21.5%</div></div>
+</section>
+<h2>Risk overlay</h2><div class="checks"><div class="check pass"><strong>PASS</strong><span>Crypto sleeve cap ≤ 10%</span><em>10.0%</em><small>limit 10.0%</small></div><div class="check pass"><strong>PASS</strong><span>Gross exposure ≤ 100%</span><em>30.0%</em><small>limit 100%</small></div><div class="check pass"><strong>PASS</strong><span>Model test drawdown budget</span><em>-10.9%</em><small>limit ≥ -20.0%</small></div><div class="check pass"><strong>PASS</strong><span>Paper ledger reconciliation</span><em>all OK</em><small>limit 0 errors</small></div><div class="check pass"><strong>PASS</strong><span>Paper kill-switch (nav ≥ 0.85)</span><em>no breach</em><small>limit nav ≥ 0.85</small></div></div>
+<h2>Self-audit core</h2><div class="card"><div class="big">Survivorship bias detected</div><div class="muted">Current S&amp;P 500 top20 36.5% CAGR collapses to 13.0% point-in-time (23.5pp gap); the oversized equity momentum result is rejected.</div><div class="muted" style="margin-top:8px">PIT member-month coverage 94.81% · 6 rejected/graveyard strategies · active paper: Commodity breakout 24m</div></div><div class="checks" style="margin-top:12px"><div class="check fail"><strong>FAIL</strong><span>Point-in-time universe</span><small>survivor top20 36.5% → PIT 13.0% (23.5pp gap); current-constituent momentum rejected</small></div><div class="check pass"><strong>PASS</strong><span>Cost stress (100 bps)</span><small>commodity 17.47% CAGR / 0.79 Sharpe; allocator includes 25 bps</small></div><div class="check pass"><strong>PASS</strong><span>Random subset/window stress</span><small>80 sims: median 20.1% CAGR, 99% positive, 80% beat buy-hold Sharpe</small></div><div class="check fail"><strong>FAIL</strong><span>Unseen names/time</span><small>PIT ranker fails US80 midcaps (7.5% vs EW 18.1%); UK21 only partial pass</small></div><div class="check fail"><strong>PENDING</strong><span>Forward paper</span><small>commodity active/empty, MAPPO research-only, equity paused</small></div></div>
+<h2>Risk engine guardrails</h2><table><thead><tr><th>Period</th><th>Book</th><th>CAGR</th><th>Vol</th><th>Sharpe</th><th>MaxDD</th><th>CVaR5</th></tr></thead><tbody><tr><td>Full</td><td>raw</td><td>13.4%</td><td>15.9%</td><td>0.88</td><td>-13.3%</td><td>-8.8%</td></tr><tr><td>Full</td><td><strong>risk-managed</strong></td><td>11.8%</td><td>12.0%</td><td>0.99</td><td>-8.7%</td><td>-5.6%</td></tr><tr><td>Test 2024-26</td><td>raw</td><td>19.4%</td><td>16.6%</td><td>1.16</td><td>-10.9%</td><td>-6.0%</td></tr><tr><td>Test 2024-26</td><td><strong>risk-managed</strong></td><td>17.8%</td><td>13.0%</td><td>1.33</td><td>-6.3%</td><td>-3.5%</td></tr></tbody></table><div class="muted" style="margin-top:8px">Interventions: {&quot;position_cap&quot;: 44, &quot;drawdown_budget&quot;: 10, &quot;vol_target&quot;: 25, &quot;cvar_cap&quot;: 12} · latest reasons: No allocation change: guardrails and signals unchanged</div>
+<h2>Analyst anomalies &amp; attention</h2><div class="card"><div class="muted" style="margin:4px 0"><strong>INFO</strong> · Crypto is at the 10% guardrail cap; further crypto signal is blocked/redistributed.</div><div class="muted" style="margin:4px 0"><strong>WARN</strong> · Cash is 70% — the model is defensive; check whether that matches the regime.</div><div class="muted" style="margin:4px 0"><strong>INFO</strong> · Regime confidence is low (0.50); allocations are mixed/defensive.</div><div class="muted" style="margin:4px 0"><strong>WARN</strong> · Latest evaluated weight row is 2026-10 (2 months behind current month); refresh caches/monthly run.</div><div class="muted" style="margin:4px 0"><strong>INFO</strong> · MAPPO test CAGR 19.4% trails capped teacher 32.3%; keep research-only.</div><div class="muted" style="margin:4px 0"><strong>INFO</strong> · Current S&amp;P 500 top20 36.5% CAGR collapses to 13.0% point-in-time (23.5pp gap); the oversized equity momentum result is rejected.</div></div>
+<h2>Strategy audit &amp; graveyard</h2><table><thead><tr><th>Strategy</th><th>Status</th>
+<th>Audit badges</th><th>Evidence</th><th>Note</th></tr></thead><tbody><tr><td><strong>Commodity breakout 24m</strong></td><td><span class="pill active_paper">active_paper</span></td><td><span class="badge active_paper">cost stressed</span><span class="badge active_paper">random stress</span><span class="badge active_paper">FRED 1997+</span><span class="badge active_paper">20 futures cross-check</span><span class="badge active_paper">forward paper</span></td><td>CAGR 29.4% · Sharpe 1.22 · DD -22.6%</td><td>17 ETFs, next-open, 25 bps; 20-futures panel confirms edge; unified artifact active; residual ETF/roll risk.</td></tr><tr><td><strong>PIT S&amp;P 500 momentum top20</strong></td><td><span class="pill rejected">rejected</span></td><td><span class="badge rejected">survivorship bias caught</span><span class="badge rejected">PIT tested</span></td><td>survivor 36.5% vs PIT 13.0% · PIT Sharpe 0.58</td><td>Current-constituent edge collapses under historical membership; paused.</td></tr><tr><td><strong>MAPPO market allocator (10% crypto cap)</strong></td><td><span class="pill research">research</span></td><td><span class="badge research">MAPPO</span><span class="badge research">walk-forward</span><span class="badge research">10% crypto cap</span><span class="badge research">explainable</span></td><td>full 13.4% / Sh 0.88; test 19.4% / Sh 1.16</td><td>BC+MAPPO; teacher test 32.3% / Sh 1.51. Not promoted yet.</td></tr><tr><td><strong>Inverse-vol 15% 3-sleeve + 10% crypto cap</strong></td><td><span class="pill research">research</span></td><td><span class="badge research">walk-forward</span><span class="badge research">cost stressed</span><span class="badge research">crypto cap 10%</span></td><td>teacher test 32.3% / Sh 1.51</td><td>Simple benchmark remains competitive; default crypto capped at 10%.</td></tr><tr><td><strong>US300 stock momentum / ranker</strong></td><td><span class="pill rejected">rejected</span></td><td><span class="badge rejected">survivorship bias</span><span class="badge rejected">PIT failed</span></td><td>old US300 ranker test 36% CAGR but biased universe</td><td>Do not promote; PIT retrain did not beat simple EW on unseen midcaps.</td></tr><tr><td><strong>Meta allocator (learned blend)</strong></td><td><span class="pill rejected">rejected</span></td><td><span class="badge rejected">cost tested</span><span class="badge rejected">failed baseline</span></td><td>test 32% CAGR vs 50/50 47%</td><td>Did not beat simple static blends; removed from paper.</td></tr><tr><td><strong>Volatility ETPs</strong></td><td><span class="pill rejected">rejected</span></td><td><span class="badge rejected">negative carry</span><span class="badge rejected">extreme DD</span></td><td>EW -24% CAGR / -95% DD</td><td>Structural decay; do not trade with momentum rules.</td></tr><tr><td><strong>Crypto monthly momentum / 12m trend</strong></td><td><span class="pill rejected">rejected</span></td><td><span class="badge rejected">high volatility</span><span class="badge rejected">cap 10%</span></td><td>6-major EW Sharpe 0.77 / -69% DD</td><td>Not a core return engine; capped at 10% inside allocator by default.</td></tr><tr><td><strong>Bonds 4-sleeve inverse-vol</strong></td><td><span class="pill rejected">rejected</span></td><td><span class="badge rejected">crowding</span><span class="badge rejected">low return</span></td><td>4-sleeve inverse-vol ~10.5% CAGR / 0.94 Sharpe</td><td>Low-vol bonds dominated inverse-vol weights; static mix only.</td></tr><tr><td><strong>Trending microcaps (Phantom-style)</strong></td><td><span class="pill research">research</span></td><td><span class="badge research">forward archive only</span><span class="badge research">no backtest</span><span class="badge research">high rug risk</span></td><td>1 snapshot captured · top 10 tokens</td><td>Snapshot collector running; paper-only after archive grows.</td></tr></tbody></table>
+<h2>Paper ledgers</h2><table><thead><tr><th>Ledger</th><th>As of</th><th>Nav</th>
+<th>Positions</th><th>Excess vs SPY</th><th>Recon</th></tr></thead>
+<tbody><tr><td>ledger</td><td>2026-12-23</td><td>1.0000</td><td>0</td><td>+0.15%</td><td>OK</td></tr><tr><td>pit_inverse_vol_ledger</td><td>—</td><td>1.0000</td><td>0</td><td>—</td><td>OK</td></tr><tr><td>pit_static50_ledger</td><td>—</td><td>1.0000</td><td>0</td><td>—</td><td>OK</td></tr><tr><td>stock_momentum_ledger</td><td>2026-12-23</td><td>0.9652</td><td>12</td><td>-3.09%</td><td>OK</td></tr><tr><td>stock_momentum_us300_ranker_ledger</td><td>—</td><td>1.0000</td><td>0</td><td>—</td><td>OK</td></tr><tr><td>stock_momentum_us300_top20_ledger</td><td>—</td><td>1.0000</td><td>0</td><td>—</td><td>OK</td></tr></tbody></table>
+<footer>Generated from local cached results; no network calls. Not investment advice.
+Research/paper only until forward validation.</footer></main></body></html>

@@ -1,0 +1,197 @@
+{
+  "generated": "2026-12-26T13:02:22+00:00",
+  "tldr": [
+    "mixed regime at 0.50 confidence; book commodity 10% / stocks 10% / crypto 10% / cash 70%.",
+    "No sleeve weight changed this month.",
+    "Risk overlay OK; guardrail interventions {'position_cap': 44, 'drawdown_budget': 10, 'vol_target': 25, 'cvar_cap': 12}.",
+    "Self-audit caught survivorship bias: Current S&P 500 top20 36.5% CAGR collapses to 13.0% point-in-time (23.5pp gap); the oversized equity momentum result is rejected."
+  ],
+  "regime": {
+    "regime": "mixed",
+    "confidence": 0.5,
+    "breadth_12m": 0.667,
+    "avg_corr_12m": 0.047,
+    "eq_ret_12": 0.1816,
+    "eq_vol_12": 0.215
+  },
+  "weights": {
+    "commodity": 0.1,
+    "stocks": 0.1,
+    "crypto": 0.1
+  },
+  "cash": 0.7,
+  "position_changes": [
+    "No sleeve weight changed this month."
+  ],
+  "position_changes_text": "No sleeve weight changed this month.",
+  "recent_trade_reasons": [
+    {
+      "date": "2026-04",
+      "reasons": [
+        "stocks added +20% to 25%: 12m trend +70% supportive; vol 28%; risk_on regime"
+      ]
+    },
+    {
+      "date": "2026-05",
+      "reasons": [
+        "commodity added +35% to 40%: 12m trend +147% supportive; vol 19%; mixed regime",
+        "stocks trimmed -15% to 10%: 12m trend still +85% (trim); vol rose 28%\u219230%; mixed regime"
+      ]
+    },
+    {
+      "date": "2026-06",
+      "reasons": [
+        "commodity trimmed -35% to 5%: 12m trend still +90% (trim); vol rose 19%\u219225%; mixed regime",
+        "stocks trimmed -5% to 5%: 12m trend still +96% (trim); vol rose 30%\u219230%; mixed regime"
+      ]
+    },
+    {
+      "date": "2026-07",
+      "reasons": [
+        "commodity added +23% to 28%: 12m trend +89% supportive; vol 25%; mixed regime",
+        "stocks added +23% to 28%: 12m trend +47% supportive; vol 43%; mixed regime",
+        "crypto trimmed -1% to 9%: 12m trend -24% weak; vol 25%; 12m drawdown -28%; mixed regime"
+      ]
+    },
+    {
+      "date": "2026-08",
+      "reasons": [
+        "commodity trimmed -18% to 10%: 12m trend still +81% (trim); vol rose 25%\u219226%; mixed regime",
+        "stocks trimmed -18% to 10%: 12m trend still +61% (trim); vol 43%; 12m drawdown -21%; mixed regime",
+        "crypto added +1% to 10%: 12m trend -28% weak but raw model added; vol fell 25%\u219224%; mixed regime"
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "severity": "info",
+      "code": "crypto_cap_binding",
+      "text": "Crypto is at the 10% guardrail cap; further crypto signal is blocked/redistributed."
+    },
+    {
+      "severity": "warn",
+      "code": "high_cash",
+      "text": "Cash is 70% \u2014 the model is defensive; check whether that matches the regime."
+    },
+    {
+      "severity": "info",
+      "code": "low_regime_confidence",
+      "text": "Regime confidence is low (0.50); allocations are mixed/defensive."
+    },
+    {
+      "severity": "warn",
+      "code": "stale_signal",
+      "text": "Latest evaluated weight row is 2026-10 (2 months behind current month); refresh caches/monthly run."
+    },
+    {
+      "severity": "info",
+      "code": "model_lags_teacher",
+      "text": "MAPPO test CAGR 19.4% trails capped teacher 32.3%; keep research-only."
+    },
+    {
+      "severity": "info",
+      "code": "survivorship_bias_detected",
+      "text": "Current S&P 500 top20 36.5% CAGR collapses to 13.0% point-in-time (23.5pp gap); the oversized equity momentum result is rejected."
+    }
+  ],
+  "guardrail_interventions": {
+    "position_cap": 44,
+    "drawdown_budget": 10,
+    "vol_target": 25,
+    "cvar_cap": 12
+  },
+  "risk_ok": true,
+  "audit": {
+    "survivorship_bias_detected": true,
+    "bias_gap_cagr": 0.2346,
+    "member_month_coverage_pct": 94.81,
+    "headline": "Current S&P 500 top20 36.5% CAGR collapses to 13.0% point-in-time (23.5pp gap); the oversized equity momentum result is rejected.",
+    "gates": [
+      {
+        "gate": "Point-in-time universe",
+        "result": "FAIL",
+        "detail": "survivor top20 36.5% \u2192 PIT 13.0% (23.5pp gap); current-constituent momentum rejected"
+      },
+      {
+        "gate": "Cost stress (100 bps)",
+        "result": "PASS",
+        "detail": "commodity 17.47% CAGR / 0.79 Sharpe; allocator includes 25 bps"
+      },
+      {
+        "gate": "Random subset/window stress",
+        "result": "PASS",
+        "detail": "80 sims: median 20.1% CAGR, 99% positive, 80% beat buy-hold Sharpe"
+      },
+      {
+        "gate": "Unseen names/time",
+        "result": "FAIL",
+        "detail": "PIT ranker fails US80 midcaps (7.5% vs EW 18.1%); UK21 only partial pass"
+      },
+      {
+        "gate": "Forward paper",
+        "result": "PENDING",
+        "detail": "commodity active/empty, MAPPO research-only, equity paused"
+      }
+    ],
+    "graveyard": [
+      {
+        "strategy": "PIT S&P 500 momentum top20",
+        "failure": "Current-constituent edge collapses under historical membership; paused.",
+        "evidence": "survivor 36.5% vs PIT 13.0% \u00b7 PIT Sharpe 0.58",
+        "badges": [
+          "survivorship bias caught",
+          "PIT tested"
+        ]
+      },
+      {
+        "strategy": "US300 stock momentum / ranker",
+        "failure": "Do not promote; PIT retrain did not beat simple EW on unseen midcaps.",
+        "evidence": "old US300 ranker test 36% CAGR but biased universe",
+        "badges": [
+          "survivorship bias",
+          "PIT failed"
+        ]
+      },
+      {
+        "strategy": "Meta allocator (learned blend)",
+        "failure": "Did not beat simple static blends; removed from paper.",
+        "evidence": "test 32% CAGR vs 50/50 47%",
+        "badges": [
+          "cost tested",
+          "failed baseline"
+        ]
+      },
+      {
+        "strategy": "Volatility ETPs",
+        "failure": "Structural decay; do not trade with momentum rules.",
+        "evidence": "EW -24% CAGR / -95% DD",
+        "badges": [
+          "negative carry",
+          "extreme DD"
+        ]
+      },
+      {
+        "strategy": "Crypto monthly momentum / 12m trend",
+        "failure": "Not a core return engine; capped at 10% inside allocator by default.",
+        "evidence": "6-major EW Sharpe 0.77 / -69% DD",
+        "badges": [
+          "high volatility",
+          "cap 10%"
+        ]
+      },
+      {
+        "strategy": "Bonds 4-sleeve inverse-vol",
+        "failure": "Low-vol bonds dominated inverse-vol weights; static mix only.",
+        "evidence": "4-sleeve inverse-vol ~10.5% CAGR / 0.94 Sharpe",
+        "badges": [
+          "crowding",
+          "low return"
+        ]
+      }
+    ],
+    "rejected_count": 6,
+    "accepted_paper": [
+      "Commodity breakout 24m"
+    ]
+  }
+}
