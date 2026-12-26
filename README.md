@@ -1,4 +1,4 @@
-# MAPO/RPS Market Research
+# maporps
 
 A research codebase for multi-agent reinforcement learning (MAPPO, PPO, DAgger,
 behavior cloning) applied to the RPS arena, systematic market signals, and
