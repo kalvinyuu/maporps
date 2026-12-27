@@ -1,0 +1,21 @@
+
+== easy (100/100 completed)
+You      median=      0 mean=     0.0 p10=      0 pos=0/100
+Ada      median=  -2521 mean= -2187.0 p10=  -3341 pos=7/100
+Bayes    median=  -2375 mean= -2059.9 p10=  -3407 pos=7/100
+Kelly    median=  -2578 mean= -2254.9 p10=  -3296 pos=5/100
+Nash     median=  -2694 mean= -2497.5 p10=  -3375 pos=1/100
+
+== medium (100/100 completed)
+You      median=      0 mean=     0.0 p10=      0 pos=0/100
+Ada      median=  -2764 mean= -2559.4 p10=  -3609 pos=2/100
+Bayes    median=   1752 mean=  2247.8 p10=  -5071 pos=62/100
+Kelly    median=   1104 mean=  1065.7 p10=  -2049 pos=67/100
+Nash     median=   1647 mean=  2440.7 p10=  -2025 pos=74/100
+
+== hard (100/100 completed)
+You      median=      0 mean=     0.0 p10=      0 pos=0/100
+Ada      median=   3755 mean=  3348.5 p10=  -4557 pos=66/100
+Bayes    median=   5492 mean=  4587.9 p10=  -3260 pos=77/100
+Kelly    median=   2422 mean=  2689.9 p10=  -1518 pos=73/100
+Nash     median=   4693 mean=  4841.1 p10=  -1235 pos=81/100
