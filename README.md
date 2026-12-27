@@ -20,7 +20,8 @@ record of rejected strategies. See [Architecture](docs/ARCHITECTURE.md) and
 | --- | --- |
 | `rl/` | 141 Python modules: environments, trainers, backtests, paper rebalance runners, risk engine, analyst agent, and unit tests. |
 | `reports/` | Generated research artifacts: 10-year commodity backtest SQLite, self-audit, strategy graveyard, daily analyst brief, unified model report, and static Market Lab dashboard. |
-| `docs/` | Architecture, research roles, execution paper, and reproduced benchmark log. |
+| `docs/` | Architecture, research roles, named agents, execution paper, and reproduced benchmark log. |
+| `branches/` | Per-branch inventories (starting with Math / Stats). |
 | `transfer-ledger.json` | Provenance and verdict for every cross-branch method transfer. |
 | `LICENSE` | MIT. |
 
@@ -79,7 +80,10 @@ Requires Python 3.10+ with standard scientific libraries (`numpy`, `pandas` are
 used by several research scripts). Run from the repo root:
 
 ```sh
-# Unit tests
+# Math / Stats branch tests (numpy + stdlib only)
+python3 -m unittest discover -s rl -p 'test_stats_methods.py'
+
+# All included unit tests
 python3 -m unittest discover -s rl -p 'test_*.py'
 
 # Backtest the active commodity breakout signal
@@ -114,6 +118,7 @@ standalone on local CSVs or public FRED/Yahoo/StockAnalysis sources.
 - [Architecture](docs/ARCHITECTURE.md) — shared core, six specialist branches, controlled method transfer, evaluation gate.
 - [Research Roles](docs/ROLES.md) — Researcher, Teacher, Verifier, Auditor, Publisher, Human; RPS persona mapping.
 - [Named Agents](docs/AGENTS.md) — Ada, Bayes, Kelly, Nash, Vega: real utility functions, role bindings, and 100-seed baseline.
+- [Math / Stats Branch](branches/math-stats.md) — numpy-only evaluation and audit methods, with unit tests.
 - [Transfer Ledger](transfer-ledger.json) — accepted and rejected cross-branch transfers with evidence.
 - [RPS → Simulations Verification](experiments/rps-to-simulations/report.md) — full role-loop run; pacing accepted, scheduling rejected on multi-seed reproduction.
 - [Execution Paper](docs/execution-paper.md) — sim-to-real execution thesis, reproduced benchmarks, and planned real-world tests.

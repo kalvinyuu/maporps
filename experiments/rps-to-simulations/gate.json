@@ -1,0 +1,34 @@
+{
+  "source": "experiments/rps-to-simulations/verifier.md",
+  "gate": "rl/stats_methods.py:seed_gate",
+  "pacing": {
+    "baseline": -7.19,
+    "seeds": [
+      -0.09,
+      0.87,
+      3.42,
+      3.84,
+      4.04
+    ],
+    "wins": 5,
+    "total": 5,
+    "win_frac": 1.0,
+    "passed": true,
+    "min_frac": 0.5
+  },
+  "scheduler": {
+    "baseline": 8.26,
+    "seeds": [
+      7.07,
+      7.58,
+      7.86,
+      8.72,
+      8.73
+    ],
+    "wins": 2,
+    "total": 5,
+    "win_frac": 0.4,
+    "passed": false,
+    "min_frac": 0.5
+  }
+}
