@@ -118,7 +118,7 @@ standalone on local CSVs or public FRED/Yahoo/StockAnalysis sources.
 - [Architecture](docs/ARCHITECTURE.md) — shared core, six specialist branches, controlled method transfer, evaluation gate.
 - [Research Roles](docs/ROLES.md) — Researcher, Teacher, Verifier, Auditor, Publisher, Human; RPS persona mapping.
 - [Named Agents](docs/AGENTS.md) — Ada, Bayes, Kelly, Nash, Vega: real utility functions, role bindings, and 100-seed baseline.
-- [Math / Stats Branch](branches/math-stats.md) — numpy-only evaluation and audit methods, with unit tests.
+- [Math / Stats Branch](branches/math-stats.md) — numpy-only evaluation methods and its five named core agents (Ezra, Maya, Milo, Amina, Zara).
 - [Transfer Ledger](transfer-ledger.json) — accepted and rejected cross-branch transfers with evidence.
 - [RPS → Simulations Verification](experiments/rps-to-simulations/report.md) — full role-loop run; pacing accepted, scheduling rejected on multi-seed reproduction.
 - [Execution Paper](docs/execution-paper.md) — sim-to-real execution thesis, reproduced benchmarks, and planned real-world tests.

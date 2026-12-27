@@ -47,6 +47,14 @@ tail (Publisher/Coordination).
 **Easy (5 amateurs):** all four bots negative; no persona beats noise when
 archetype dominates.
 
+## Per-branch named agents
+
+The Math / Stats branch has its own five core agents — **Ezra, Maya, Milo,
+Amina, Zara** — sampled deterministically on 2026-12-27 and bound to the same
+five role temperaments with concrete evaluation tools. See
+[branches/math-stats.md](../branches/math-stats.md) and `rl/branch_agents.py`.
+They are role dispatchers over `stats_methods.py`, not learned policies.
+
 ## Scaling: 5 core agents → 50, without 50 networks
 
 You do not need 50 independent neural networks. Start with the **5 core agents

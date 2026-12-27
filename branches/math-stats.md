@@ -18,6 +18,25 @@ learned parameters. Every method is unit-tested in `rl/test_stats_methods.py`.
 | `tail_risk` | p10, CVaR, worst | Finance, Nash-style auditing |
 | `monte_carlo` | seeded resampling distribution + CI + P(positive) | Researcher, Auditor, stress tests |
 
+## Named core agents (`rl/branch_agents.py`)
+
+Five arbitrary modern names sampled deterministically on 2026-12-27
+(`random.Random("maporps-2026-12-27").sample(...)`), each bound to a role,
+an RPS persona temperament from [docs/AGENTS.md](../docs/AGENTS.md), and a
+concrete `stats_methods.py` tool. Callable via `run(name, experiment)`.
+
+| Agent | Role | Persona temperament | Tool |
+| --- | --- | --- | --- |
+| **Ezra** | Auditor | Nash (variance penalty) | `survivorship_gap` + `tail_risk` → `reject` |
+| **Maya** | Verifier | Bayes (confidence sharpening) | `seed_gate` |
+| **Milo** | Teacher | Kelly (log growth) | `bootstrap_ci` + `monte_carlo` |
+| **Amina** | Researcher | Vega (variance seeking) | `calibration` |
+| **Zara** | Publisher | Ada (expected value) | verdict + evidence + limitations |
+
+Tests in `rl/test_branch_agents.py` include Maya reproducing the real
+scheduler (2/5 reject) and pacing (5/5 pass) verdicts, and Ezra reproducing the
+23.5pp survivorship gap.
+
 ## Existing scattered methods in `rl/`
 
 | File | Method | Status |
