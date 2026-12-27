@@ -32,9 +32,9 @@
         "pacing_reward": { "learned": 4.04, "heuristic": -7.19 },
         "scheduler_reward": { "learned": 8.54, "ev_aware": 8.26 }
       },
-      "decision": "accepted",
-      "reason": "Beat receiving-branch heuristics on both pacing and scheduling demos.",
-      "evidence": "README.md"
+      "decision": "partial",
+      "reason": "Pacing accepted (5/5 seeds beat heuristic); scheduling rejected (2/5 seeds beat ev_aware). Previously reported scheduling 8.54 was a favourable seed.",
+      "evidence": "experiments/rps-to-simulations/report.md"
     },
     {
       "id": "math-stats-audit-to-finance",

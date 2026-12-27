@@ -114,6 +114,7 @@ standalone on local CSVs or public FRED/Yahoo/StockAnalysis sources.
 - [Architecture](docs/ARCHITECTURE.md) — shared core, six specialist branches, controlled method transfer, evaluation gate.
 - [Research Roles](docs/ROLES.md) — Researcher, Teacher, Verifier, Auditor, Publisher, Human; RPS persona mapping.
 - [Transfer Ledger](transfer-ledger.json) — accepted and rejected cross-branch transfers with evidence.
+- [RPS → Simulations Verification](experiments/rps-to-simulations/report.md) — full role-loop run; pacing accepted, scheduling rejected on multi-seed reproduction.
 - [Execution Paper](docs/execution-paper.md) — sim-to-real execution thesis, reproduced benchmarks, and planned real-world tests.
 - [Execution Log](docs/execution-log.md) — 2026-12-26 experiment log and microstructure capture notes.
 

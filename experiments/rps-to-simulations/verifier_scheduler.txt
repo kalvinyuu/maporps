@@ -1,0 +1,17 @@
+bc epoch 120/120 loss=0.6668 op_acc=1.000 samples=512
+update  25/200 reward/episode=   6.90 entropy=0.119 elapsed=  1.7s
+update  50/200 reward/episode=   7.23 entropy=0.110 elapsed=  3.5s
+update  75/200 reward/episode=   9.38 entropy=0.102 elapsed=  5.2s
+update 100/200 reward/episode=   8.27 entropy=0.109 elapsed=  6.9s
+update 125/200 reward/episode=   9.64 entropy=0.106 elapsed=  8.7s
+update 150/200 reward/episode=   8.31 entropy=0.081 elapsed= 10.4s
+update 175/200 reward/episode=   7.88 entropy=0.057 elapsed= 12.1s
+update 200/200 reward/episode=   7.66 entropy=0.087 elapsed= 13.9s
+policy          reward     done  expired    runs    spent
+learned           7.07     9.70    17.13   11.53    23.80
+ev_aware          8.26     9.73    17.20   10.33    23.83
+match             8.07    10.23    17.10   10.73    23.76
+always_min       -3.54    16.10    14.57   48.00    24.00
+always_max       -4.19     4.33    18.20    5.00    24.00
+random            1.89     7.77    17.53   10.77    23.82
+saved rps-market/experiments/rps-to-simulations/verifier_scheduler.json

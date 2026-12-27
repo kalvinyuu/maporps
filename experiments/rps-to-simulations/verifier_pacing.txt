@@ -1,0 +1,22 @@
+update  10/150 reward/episode= -14.60 entropy=0.985 elapsed=  1.2s
+update  20/150 reward/episode=  -5.10 entropy=1.096 elapsed=  2.3s
+update  30/150 reward/episode= -14.66 entropy=1.157 elapsed=  3.5s
+update  40/150 reward/episode=  -6.39 entropy=1.137 elapsed=  4.5s
+update  50/150 reward/episode=  -6.56 entropy=0.940 elapsed=  5.6s
+update  60/150 reward/episode=   0.37 entropy=0.995 elapsed=  6.7s
+update  70/150 reward/episode=   1.35 entropy=0.866 elapsed=  7.8s
+update  80/150 reward/episode=   1.65 entropy=0.971 elapsed=  8.9s
+update  90/150 reward/episode=   0.78 entropy=0.784 elapsed= 10.0s
+update 100/150 reward/episode=   1.45 entropy=0.895 elapsed= 11.1s
+update 110/150 reward/episode=   2.71 entropy=0.859 elapsed= 12.2s
+update 120/150 reward/episode=   1.20 entropy=0.944 elapsed= 13.3s
+update 130/150 reward/episode=  -0.30 entropy=0.984 elapsed= 14.4s
+update 140/150 reward/episode=   6.38 entropy=1.005 elapsed= 15.4s
+update 150/150 reward/episode=   6.41 entropy=0.921 elapsed= 16.5s
+policy          reward  delivered  bounces  complaints  burned
+learned           3.84      448.0    101.0       5.97    0.00
+heuristic        -7.19      256.0     35.7       1.67    0.00
+fixed8         -137.67      406.2    155.4       5.70   64.13
+always_all     -133.88      404.3    153.7       8.67   60.87
+random          -65.47      403.7    121.1       6.70   30.13
+saved rps-market/experiments/rps-to-simulations/verifier_pacing.json

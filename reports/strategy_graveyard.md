@@ -31,3 +31,8 @@
 - **Evidence:** 4-sleeve inverse-vol ~10.5% CAGR / 0.94 Sharpe
 - **Why rejected:** Low-vol bonds dominated inverse-vol weights; static mix only.
 - **Audit badges:** crowding, low return
+
+## MAPPO scheduler advantage over ev_aware (Simulations branch)
+- **Evidence:** 5 seeds = 7.07 / 7.58 / 7.86 / 8.72 / 8.73 vs ev_aware 8.26; only 2/5 beat baseline.
+- **Why rejected:** Previously reported 8.54 was a favourable single seed; the claimed advantage is seed-dependent. See `experiments/rps-to-simulations/report.md`.
+- **Audit badges:** multi-seed verification, single-seed reporting caught
