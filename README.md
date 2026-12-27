@@ -1,9 +1,14 @@
 # maporps
 
-A research codebase for multi-agent reinforcement learning (MAPPO, PPO, DAgger,
-behavior cloning) applied to the RPS arena, systematic market signals, and
-real-world order execution. Built for reproducible experiments, explicit
-out-of-sample promotion gates, and an honest record of rejected strategies.
+A multi-branch research system for multi-agent reinforcement learning
+(MAPPO, PPO, DAgger, behavior cloning), probability calibration, and
+risk-aware control. Branches: **Math / Stats**, **RPS**, **Finance**,
+**Gambling**, **Simulations**, and **Coding**. Methods transfer between
+branches under explicit out-of-sample gates; strategies stay local.
+
+Built for reproducible experiments, independent verification, and an honest
+record of rejected strategies. See [Architecture](docs/ARCHITECTURE.md) and
+[Research Roles](docs/ROLES.md).
 
 > **Research and paper only.** No live capital, no brokerage connectivity, and
 > no deployable trading alpha is claimed. Several experiments exist to show a
@@ -15,7 +20,8 @@ out-of-sample promotion gates, and an honest record of rejected strategies.
 | --- | --- |
 | `rl/` | 141 Python modules: environments, trainers, backtests, paper rebalance runners, risk engine, analyst agent, and unit tests. |
 | `reports/` | Generated research artifacts: 10-year commodity backtest SQLite, self-audit, strategy graveyard, daily analyst brief, unified model report, and static Market Lab dashboard. |
-| `docs/` | Research notes, transfer plan, execution paper, and reproduced benchmark log. |
+| `docs/` | Architecture, research roles, execution paper, and reproduced benchmark log. |
+| `transfer-ledger.json` | Provenance and verdict for every cross-branch method transfer. |
 | `LICENSE` | MIT. |
 
 Note: model weights and raw captured market data are **not** included in this
@@ -105,6 +111,9 @@ standalone on local CSVs or public FRED/Yahoo/StockAnalysis sources.
 - [Unified Market Model](reports/unified_market_model.md) — active signal, promotion gates, RPS transfer ablation.
 - [Commodity Breakout 10Y](reports/commodity_breakout_10y.md) — SQLite schema, panels, and example queries.
 - [Market Lab Dashboard](reports/dashboard.html) — static HTML overview of the book, risk overlay, and audit.
+- [Architecture](docs/ARCHITECTURE.md) — shared core, six specialist branches, controlled method transfer, evaluation gate.
+- [Research Roles](docs/ROLES.md) — Researcher, Teacher, Verifier, Auditor, Publisher, Human; RPS persona mapping.
+- [Transfer Ledger](transfer-ledger.json) — accepted and rejected cross-branch transfers with evidence.
 - [Execution Paper](docs/execution-paper.md) — sim-to-real execution thesis, reproduced benchmarks, and planned real-world tests.
 - [Execution Log](docs/execution-log.md) — 2026-12-26 experiment log and microstructure capture notes.
 

@@ -1,0 +1,57 @@
+{
+  "schema": "maporps-transfer-ledger/v1",
+  "rule": "Methods transfer across branches; strategies stay local. Accepted only when the transfer beats the receiving branch baseline out-of-sample with costs and bias checks.",
+  "entries": [
+    {
+      "id": "rps-trunk-to-futures-gate",
+      "date": "2026-12-24",
+      "from_branch": "RPS",
+      "to_branch": "Finance",
+      "method": "expert-BC shared trunk (30 RPS expert episodes, 2415 steps; train/val op accuracy 0.82/0.80)",
+      "source": "rl/experiment_rps_pretrain_market.py",
+      "baseline": "random init",
+      "result": {
+        "futures_test_auc": { "baseline": 0.541, "transfer": 0.551 },
+        "futures_test_sharpe": { "baseline": 1.02, "transfer": 1.08 },
+        "etf_test_auc": { "baseline": 0.536, "transfer": 0.548 },
+        "etf_test_sharpe": { "baseline": 1.28, "transfer": 1.24 }
+      },
+      "decision": "rejected",
+      "reason": "External ETF promotion gates failed; small futures-only lift does not justify promotion into the active market signal.",
+      "evidence": "reports/unified_market_model.md"
+    },
+    {
+      "id": "factorized-masked-actor-to-non-trading-control",
+      "date": "2026-12-24",
+      "from_branch": "RPS",
+      "to_branch": "Simulations",
+      "method": "factorized op x stake actor, masked sampling, CTDE critic, risk-aware reward",
+      "source": "rl/rl_common.py",
+      "baseline": "domain heuristics",
+      "result": {
+        "pacing_reward": { "learned": 4.04, "heuristic": -7.19 },
+        "scheduler_reward": { "learned": 8.54, "ev_aware": 8.26 }
+      },
+      "decision": "accepted",
+      "reason": "Beat receiving-branch heuristics on both pacing and scheduling demos.",
+      "evidence": "README.md"
+    },
+    {
+      "id": "math-stats-audit-to-finance",
+      "date": "2026-12-26",
+      "from_branch": "Math / Stats",
+      "to_branch": "Finance",
+      "method": "point-in-time membership test and survivorship-bias gap measurement",
+      "source": "rl/research_point_in_time.py",
+      "baseline": "current-constituent top-20 momentum",
+      "result": {
+        "biased_cagr": 0.365,
+        "pit_cagr": 0.130,
+        "gap_pp": 23.5
+      },
+      "decision": "accepted_as_rejection",
+      "reason": "Audit method correctly rejected an oversized equity momentum result; moved to strategy graveyard.",
+      "evidence": "reports/audit.json"
+    }
+  ]
+}
