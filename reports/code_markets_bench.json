@@ -1,0 +1,289 @@
+{
+  "code": {
+    "scripted": {
+      "tasks": 12,
+      "pass_rate": 1.0,
+      "mean_steps": 10.0,
+      "mean_reward": 1.74,
+      "rows": [
+        {
+          "task": "clampValue",
+          "passed": true,
+          "steps": 10,
+          "reward": 1.74
+        },
+        {
+          "task": "dedupe",
+          "passed": true,
+          "steps": 10,
+          "reward": 1.74
+        },
+        {
+          "task": "isEven",
+          "passed": true,
+          "steps": 10,
+          "reward": 1.74
+        },
+        {
+          "task": "maxOf",
+          "passed": true,
+          "steps": 10,
+          "reward": 1.74
+        },
+        {
+          "task": "reverseString",
+          "passed": true,
+          "steps": 10,
+          "reward": 1.74
+        },
+        {
+          "task": "sumNumbers",
+          "passed": true,
+          "steps": 10,
+          "reward": 1.74
+        },
+        {
+          "task": "countPositive",
+          "passed": true,
+          "steps": 10,
+          "reward": 1.74
+        },
+        {
+          "task": "minOf",
+          "passed": true,
+          "steps": 10,
+          "reward": 1.74
+        },
+        {
+          "task": "containsPositive",
+          "passed": true,
+          "steps": 10,
+          "reward": 1.74
+        },
+        {
+          "task": "doubleAll",
+          "passed": true,
+          "steps": 10,
+          "reward": 1.74
+        },
+        {
+          "task": "firstOf",
+          "passed": true,
+          "steps": 10,
+          "reward": 1.74
+        },
+        {
+          "task": "sumSquares",
+          "passed": true,
+          "steps": 10,
+          "reward": 1.74
+        }
+      ]
+    },
+    "bc_hash_policy": {
+      "tasks": 12,
+      "pass_rate": 0.6667,
+      "mean_steps": 9.17,
+      "mean_reward": 0.9675,
+      "rows": [
+        {
+          "task": "clampValue",
+          "passed": true,
+          "steps": 15,
+          "reward": 1.35
+        },
+        {
+          "task": "dedupe",
+          "passed": true,
+          "steps": 1,
+          "reward": 1.0
+        },
+        {
+          "task": "isEven",
+          "passed": true,
+          "steps": 15,
+          "reward": 2.06
+        },
+        {
+          "task": "maxOf",
+          "passed": true,
+          "steps": 3,
+          "reward": 1.08
+        },
+        {
+          "task": "reverseString",
+          "passed": true,
+          "steps": 15,
+          "reward": 2.85
+        },
+        {
+          "task": "sumNumbers",
+          "passed": false,
+          "steps": 15,
+          "reward": -1.15
+        },
+        {
+          "task": "countPositive",
+          "passed": false,
+          "steps": 15,
+          "reward": 0.25
+        },
+        {
+          "task": "minOf",
+          "passed": true,
+          "steps": 2,
+          "reward": 1.02
+        },
+        {
+          "task": "containsPositive",
+          "passed": true,
+          "steps": 6,
+          "reward": 1.2
+        },
+        {
+          "task": "doubleAll",
+          "passed": false,
+          "steps": 6,
+          "reward": 0.1
+        },
+        {
+          "task": "firstOf",
+          "passed": true,
+          "steps": 4,
+          "reward": 1.87
+        },
+        {
+          "task": "sumSquares",
+          "passed": false,
+          "steps": 13,
+          "reward": -0.02
+        }
+      ]
+    },
+    "tasks": [
+      "clampValue",
+      "dedupe",
+      "isEven",
+      "maxOf",
+      "reverseString",
+      "sumNumbers",
+      "countPositive",
+      "minOf",
+      "containsPositive",
+      "doubleAll",
+      "firstOf",
+      "sumSquares"
+    ]
+  },
+  "markets": {
+    "commodities_daily": {
+      "symbols": [
+        "BRENT",
+        "NATGAS",
+        "WTI"
+      ],
+      "holdout_fraction": 0.3,
+      "cost_bps": 10.0,
+      "strategies": {
+        "buy_hold": {
+          "symbols": 3,
+          "mean_sharpe": 0.605,
+          "mean_cagr": 0.0911,
+          "mean_max_drawdown": -0.9094
+        },
+        "vol_target": {
+          "symbols": 3,
+          "mean_sharpe": 0.637,
+          "mean_cagr": 0.2371,
+          "mean_max_drawdown": -0.4028
+        },
+        "trend": {
+          "symbols": 3,
+          "mean_sharpe": -0.346,
+          "mean_cagr": -0.1847,
+          "mean_max_drawdown": -0.7315
+        },
+        "mean_reversion": {
+          "symbols": 3,
+          "mean_sharpe": -0.435,
+          "mean_cagr": -0.1253,
+          "mean_max_drawdown": -0.6944
+        },
+        "combo": {
+          "symbols": 3,
+          "mean_sharpe": -0.507,
+          "mean_cagr": -0.1384,
+          "mean_max_drawdown": -0.6305
+        },
+        "teacher": {
+          "symbols": 3,
+          "mean_sharpe": 0.267,
+          "mean_cagr": 0.044,
+          "mean_max_drawdown": -0.3289
+        }
+      }
+    },
+    "etf_monthly": {
+      "symbols": [
+        "SPY_monthly",
+        "QQQ_monthly",
+        "IWM_monthly",
+        "TLT_monthly",
+        "GLD_monthly",
+        "DBC_monthly",
+        "HYG_monthly",
+        "BNDX_monthly"
+      ],
+      "holdout_fraction": 0.3,
+      "cost_bps": 10.0,
+      "strategies": {
+        "buy_hold": {
+          "symbols": 8,
+          "mean_sharpe": 0.988,
+          "mean_cagr": 0.1193,
+          "mean_max_drawdown": -0.1284
+        },
+        "vol_target": {
+          "symbols": 8,
+          "mean_sharpe": 0.987,
+          "mean_cagr": 0.1191,
+          "mean_max_drawdown": -0.1284
+        },
+        "trend": {
+          "symbols": 8,
+          "mean_sharpe": 0.804,
+          "mean_cagr": 0.0917,
+          "mean_max_drawdown": -0.1531
+        },
+        "mean_reversion": {
+          "symbols": 8,
+          "mean_sharpe": -0.677,
+          "mean_cagr": -0.0677,
+          "mean_max_drawdown": -0.2539
+        },
+        "combo": {
+          "symbols": 8,
+          "mean_sharpe": 0.635,
+          "mean_cagr": 0.0131,
+          "mean_max_drawdown": -0.042
+        },
+        "teacher": {
+          "symbols": 8,
+          "mean_sharpe": 0.876,
+          "mean_cagr": 0.1059,
+          "mean_max_drawdown": -0.1272
+        }
+      }
+    }
+  },
+  "goals": {
+    "code_scripted_all_pass": true,
+    "code_bc_policy_ran": true,
+    "markets_strategy_beats_buy_hold_sharpe": true
+  },
+  "market_best": {
+    "strategy": "vol_target",
+    "sharpe": 0.637,
+    "buy_hold_sharpe": 0.605
+  }
+}

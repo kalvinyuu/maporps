@@ -1,0 +1,10 @@
+{
+  "env": "live",
+  "contract_version": 1,
+  "obs_dim": 3,
+  "obs_layout": [{ "name": "task_onehot", "size": 3 }],
+  "agents": ["router"],
+  "heads": { "model": 2 },
+  "mask_keys": ["model"],
+  "max_steps": 1
+}

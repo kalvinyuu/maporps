@@ -1,0 +1,286 @@
+[
+  {
+    "kind": "update",
+    "update": 1,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": -0.0252,
+    "value_loss": 1.5002,
+    "entropy": 0.1855,
+    "ticks": 512,
+    "episodes": 4
+  },
+  {
+    "kind": "update",
+    "update": 2,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": 0.0189,
+    "value_loss": 1.6151,
+    "entropy": 0.1713,
+    "ticks": 1024,
+    "episodes": 12
+  },
+  {
+    "kind": "update",
+    "update": 3,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": -0.2187,
+    "value_loss": 1.9984,
+    "entropy": 0.1904,
+    "ticks": 1536,
+    "episodes": 20
+  },
+  {
+    "kind": "update",
+    "update": 4,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": -0.0455,
+    "value_loss": 0.9972,
+    "entropy": 0.144,
+    "ticks": 2048,
+    "episodes": 28
+  },
+  {
+    "kind": "update",
+    "update": 5,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": -0.0002,
+    "value_loss": 0.8744,
+    "entropy": 0.1523,
+    "ticks": 2560,
+    "episodes": 36
+  },
+  {
+    "kind": "update",
+    "update": 6,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": 0.0023,
+    "value_loss": 1.4315,
+    "entropy": 0.188,
+    "ticks": 3072,
+    "episodes": 40
+  },
+  {
+    "kind": "update",
+    "update": 7,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": 0.15,
+    "value_loss": 1.4255,
+    "entropy": 0.1885,
+    "ticks": 3584,
+    "episodes": 48
+  },
+  {
+    "kind": "update",
+    "update": 8,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": 0.091,
+    "value_loss": 1.7988,
+    "entropy": 0.1723,
+    "ticks": 4096,
+    "episodes": 56
+  },
+  {
+    "kind": "update",
+    "update": 9,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": -0.0716,
+    "value_loss": 1.4579,
+    "entropy": 0.2444,
+    "ticks": 4608,
+    "episodes": 64
+  },
+  {
+    "kind": "update",
+    "update": 10,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": -0.0114,
+    "value_loss": 0.8902,
+    "entropy": 0.2329,
+    "ticks": 5120,
+    "episodes": 72
+  },
+  {
+    "kind": "update",
+    "update": 11,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": -0.0437,
+    "value_loss": 1.5492,
+    "entropy": 0.2007,
+    "ticks": 5632,
+    "episodes": 80
+  },
+  {
+    "kind": "update",
+    "update": 12,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": 0.0739,
+    "value_loss": 1.2058,
+    "entropy": 0.1829,
+    "ticks": 6144,
+    "episodes": 84
+  },
+  {
+    "kind": "update",
+    "update": 13,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": 0.1263,
+    "value_loss": 2.2626,
+    "entropy": 0.2047,
+    "ticks": 6656,
+    "episodes": 92
+  },
+  {
+    "kind": "update",
+    "update": 14,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": 0.0677,
+    "value_loss": 1.1549,
+    "entropy": 0.1902,
+    "ticks": 7168,
+    "episodes": 100
+  },
+  {
+    "kind": "update",
+    "update": 15,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": 0.0355,
+    "value_loss": 0.9709,
+    "entropy": 0.1665,
+    "ticks": 7680,
+    "episodes": 108
+  },
+  {
+    "kind": "update",
+    "update": 16,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": -0.1144,
+    "value_loss": 1.424,
+    "entropy": 0.2123,
+    "ticks": 8192,
+    "episodes": 116
+  },
+  {
+    "kind": "update",
+    "update": 17,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": -0.0866,
+    "value_loss": 0.8051,
+    "entropy": 0.1716,
+    "ticks": 8704,
+    "episodes": 124
+  },
+  {
+    "kind": "update",
+    "update": 18,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": -0.1599,
+    "value_loss": 1.0868,
+    "entropy": 0.204,
+    "ticks": 9216,
+    "episodes": 128
+  },
+  {
+    "kind": "update",
+    "update": 19,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": -0.0855,
+    "value_loss": 1.3926,
+    "entropy": 0.2039,
+    "ticks": 9728,
+    "episodes": 136
+  },
+  {
+    "kind": "update",
+    "update": 20,
+    "teacher_w": 0.3,
+    "aux_kl": 0.0,
+    "policy_loss": -0.0523,
+    "value_loss": 2.3357,
+    "entropy": 0.2763,
+    "ticks": 10240,
+    "episodes": 144
+  },
+  {
+    "kind": "eval",
+    "update": 20,
+    "teacher_w": 0.3,
+    "eval": {
+      "easy": {
+        "games": 10,
+        "median": 2790,
+        "mean": 3191,
+        "p10": 1442,
+        "p90": 6076,
+        "positive": 9
+      },
+      "medium": {
+        "games": 10,
+        "median": 3894,
+        "mean": 4446,
+        "p10": 2926,
+        "p90": 7578,
+        "positive": 9
+      },
+      "hard": {
+        "games": 10,
+        "median": 3895,
+        "mean": 3377,
+        "p10": 50,
+        "p90": 5880,
+        "positive": 9
+      }
+    },
+    "worst": 3511.0
+  },
+  {
+    "kind": "final_eval",
+    "update": 20,
+    "teacher_w": 0.3,
+    "eval": {
+      "easy": {
+        "games": 10,
+        "median": 2790,
+        "mean": 3191,
+        "p10": 1442,
+        "p90": 6076,
+        "positive": 9
+      },
+      "medium": {
+        "games": 10,
+        "median": 3894,
+        "mean": 4446,
+        "p10": 2926,
+        "p90": 7578,
+        "positive": 9
+      },
+      "hard": {
+        "games": 10,
+        "median": 3895,
+        "mean": 3377,
+        "p10": 50,
+        "p90": 5880,
+        "positive": 9
+      }
+    },
+    "worst": 3511.0
+  }
+]

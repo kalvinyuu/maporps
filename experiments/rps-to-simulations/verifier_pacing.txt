@@ -19,4 +19,4 @@ heuristic        -7.19      256.0     35.7       1.67    0.00
 fixed8         -137.67      406.2    155.4       5.70   64.13
 always_all     -133.88      404.3    153.7       8.67   60.87
 random          -65.47      403.7    121.1       6.70   30.13
-saved rps-market/experiments/rps-to-simulations/verifier_pacing.json
+saved las/experiments/rps-to-simulations/verifier_pacing.json

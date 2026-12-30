@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T13:02:22+00:00",
+  "generated": "2026-12-29T14:13:46+00:00",
   "regime": {
     "regime": "mixed",
     "confidence": 0.5,
@@ -561,7 +561,7 @@
       {
         "name": "commodity_rebalance",
         "returncode": 0,
-        "stdout": "strategy=breakout target_vol=0.2 max_gross=2.0\nas_of=2026-12-24 completed_through=2026-11-02\ntarget gross=0.000 positions=0/17\ntarget weights:\nfilled signal=2026-11-02 at 2026-12-01 open turnover=0.000 cost=25.0bps\npaper equity=1.0000 nav=1.0000 fills=1 ledger=/Users/kalvinyu/Dev/attempts/ai/rps-market/data/market/paper/ledger.json",
+        "stdout": "strategy=breakout target_vol=0.2 max_gross=2.0\nas_of=2026-12-24 completed_through=2026-11-02\ntarget gross=0.000 positions=0/17\ntarget weights:\nfilled signal=2026-11-02 at 2026-12-01 open turnover=0.000 cost=25.0bps\npaper equity=1.0000 nav=1.0000 fills=1 ledger=/Users/kalvinyu/Dev/attempts/ai/las/data/market/paper/ledger.json",
         "stderr": ""
       },
       {
@@ -754,7 +754,7 @@
     }
   },
   "analyst": {
-    "generated": "2026-12-26T13:02:22+00:00",
+    "generated": "2026-12-29T14:13:46+00:00",
     "tldr": [
       "mixed regime at 0.50 confidence; book commodity 10% / stocks 10% / crypto 10% / cash 70%.",
       "No sleeve weight changed this month.",

@@ -1,0 +1,28 @@
+{
+  "name": "@shopg41/las",
+  "version": "0.1.0",
+  "description": "Client and CLI for the LAS checked-work harness",
+  "license": "MIT",
+  "author": "shopG41 contributors",
+  "type": "module",
+  "bin": { "las-harness": "./cli.js" },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": ["index.js", "index.d.ts", "cli.js", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["las", "harness", "agents", "work-loop", "code-synthesis"],
+  "repository": {
+    "type": "git",
+    "url": "https://git.shopg41.com/kalvin/monorepo.git",
+    "directory": "ai/las/sdk"
+  },
+  "homepage": "https://huggingface.co/shopg41/las",
+  "publishConfig": { "access": "public" }
+}

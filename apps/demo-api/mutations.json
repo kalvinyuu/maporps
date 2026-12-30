@@ -1,0 +1,16 @@
+[
+  { "id": "b1-low-stock-boundary", "file": "src/catalog.ts", "op": "boundary", "find": "if (count < 5)", "replace": "if (count <= 5)" },
+  { "id": "c1-drop-pct-negative-check", "file": "src/catalog.ts", "op": "condition", "find": "if (cents < 0 || pct < 0 || pct > 100) {", "replace": "if (cents < 0 || pct > 100) {" },
+  { "id": "a1-floor-instead-of-round", "file": "src/catalog.ts", "op": "arithmetic", "find": "return Math.round(cents * (1 - pct / 100))", "replace": "return Math.floor(cents * (1 - pct / 100))" },
+  { "id": "s1-uppercase-slug", "file": "src/catalog.ts", "op": "string", "find": ".toLowerCase()", "replace": ".toUpperCase()" },
+
+  { "id": "b2-pct-100-boundary", "file": "src/catalog.ts", "op": "boundary", "find": "pct > 100", "replace": "pct >= 100" },
+  { "id": "c2-drop-cents-negative-check", "file": "src/catalog.ts", "op": "condition", "find": "if (cents < 0 || pct < 0 || pct > 100) {", "replace": "if (pct < 0 || pct > 100) {" },
+  { "id": "a2-page-offset", "file": "src/catalog.ts", "op": "arithmetic", "find": "const start = (page - 1) * size", "replace": "const start = page * size" },
+  { "id": "s2-underscore-separator", "file": "src/catalog.ts", "op": "string", "find": ".replace(/[^a-z0-9]+/g, \"-\")", "replace": ".replace(/[^a-z0-9]+/g, \"_\")" },
+
+  { "id": "b3-negative-cents-boundary", "file": "src/catalog.ts", "op": "boundary", "find": "cents < 0 ||", "replace": "cents < -1 ||" },
+  { "id": "c3-zero-cents-condition", "file": "src/catalog.ts", "op": "condition", "find": "cents < 0 ||", "replace": "cents <= 0 ||" },
+  { "id": "a3-page-size-off-by-one", "file": "src/catalog.ts", "op": "arithmetic", "find": "Math.min(total, start + size)", "replace": "Math.min(total, start + size - 1)" },
+  { "id": "s3-strip-leading-only", "file": "src/catalog.ts", "op": "string", "find": ".replace(/^-+|-+$/g, \"\")", "replace": ".replace(/^-+/g, \"\")" }
+]

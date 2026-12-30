@@ -1,0 +1,83 @@
+{
+  "policyA": "affect",
+  "policyB": "learned",
+  "seeds": [
+    "homeo-1",
+    "homeo-2",
+    "homeo-3",
+    "homeo-4"
+  ],
+  "meanDeltaPassRate": 0.0105,
+  "meanDeltaReward": -0.0317,
+  "bWinsOnReward": 1,
+  "rows": [
+    {
+      "seed": "homeo-1",
+      "a": {
+        "seed": "homeo-1",
+        "policy": "affect",
+        "work": 423,
+        "pass_rate": 0.6667,
+        "mean_reward": 0.3416
+      },
+      "b": {
+        "seed": "homeo-1",
+        "policy": "learned",
+        "work": 429,
+        "pass_rate": 0.6643,
+        "mean_reward": 0.2963
+      }
+    },
+    {
+      "seed": "homeo-2",
+      "a": {
+        "seed": "homeo-2",
+        "policy": "affect",
+        "work": 431,
+        "pass_rate": 0.652,
+        "mean_reward": 0.3253
+      },
+      "b": {
+        "seed": "homeo-2",
+        "policy": "learned",
+        "work": 427,
+        "pass_rate": 0.6698,
+        "mean_reward": 0.2859
+      }
+    },
+    {
+      "seed": "homeo-3",
+      "a": {
+        "seed": "homeo-3",
+        "policy": "affect",
+        "work": 425,
+        "pass_rate": 0.6376,
+        "mean_reward": 0.2976
+      },
+      "b": {
+        "seed": "homeo-3",
+        "policy": "learned",
+        "work": 432,
+        "pass_rate": 0.669,
+        "mean_reward": 0.2988
+      }
+    },
+    {
+      "seed": "homeo-4",
+      "a": {
+        "seed": "homeo-4",
+        "policy": "affect",
+        "work": 437,
+        "pass_rate": 0.6362,
+        "mean_reward": 0.3055
+      },
+      "b": {
+        "seed": "homeo-4",
+        "policy": "learned",
+        "work": 434,
+        "pass_rate": 0.6313,
+        "mean_reward": 0.262
+      }
+    }
+  ]
+}

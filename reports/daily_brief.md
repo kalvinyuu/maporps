@@ -1,4 +1,4 @@
-# RPS Market Lab — Analyst Brief (2026-12-26)
+# RPS Market Lab — Analyst Brief (2026-12-29)
 
 > Research and paper only. No live capital. Advisory narrative only.
 

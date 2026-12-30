@@ -1,0 +1,25 @@
+{
+  "env": "web",
+  "contract_version": 1,
+  "obs_dim": 18,
+  "obs_layout": [
+    {
+      "name": "tried_mask",
+      "size": 17
+    },
+    {
+      "name": "step_frac",
+      "size": 1
+    }
+  ],
+  "agents": [
+    "breaker"
+  ],
+  "heads": {
+    "probe": 17
+  },
+  "mask_keys": [
+    "probe"
+  ],
+  "max_steps": 4
+}

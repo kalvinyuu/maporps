@@ -1,0 +1,47 @@
+[
+  {
+    "id": "fix-prove",
+    "name": "Fix + prove",
+    "description": "Finish the task, commit, then fix every mutation the LAS breaker survives.",
+    "task": "Complete the requested task, verify it, and commit all changes with a clear git message. Do not leave uncommitted work.",
+    "maxRounds": 4,
+    "maxMinutes": 20,
+    "maxTokens": 600000
+  },
+  {
+    "id": "hard-fix",
+    "name": "Hard fix (escalate)",
+    "description": "Same gates, but escalate to OpenCode Go DeepSeek after a failed round or breaker gap.",
+    "task": "Complete the requested task, verify it, and commit all changes with a clear git message. If a round or breaker probe fails, fix the gaps with regression tests and commit again.",
+    "maxRounds": 5,
+    "escalateModel": "opencode-go/deepseek-v4.1-flash",
+    "maxMinutes": 30,
+    "maxTokens": 1200000
+  },
+  {
+    "id": "docs-rag",
+    "name": "Docs for RAG",
+    "description": "Update Markdown docs and CHANGELOG so Ask LAS / RAG can retrieve the new behavior.",
+    "task": "Update the relevant existing Markdown documentation, USAGE/README and CHANGELOG entry for the current work so Ask LAS/RAG can retrieve it. Prefer editing existing docs over new pages. Commit the documentation.",
+    "maxRounds": 3,
+    "maxMinutes": 10,
+    "maxTokens": 250000
+  },
+  {
+    "id": "supervise",
+    "name": "Supervise current work",
+    "description": "No new task: watch the current window until its work is committed and the breaker is clean.",
+    "maxRounds": 4,
+    "maxMinutes": 15,
+    "maxTokens": 400000
+  },
+  {
+    "id": "research-spec",
+    "name": "Research → spec",
+    "description": "Read local docs/code, write a concise Markdown spec or report, commit it, no feature code.",
+    "task": "Research the requested topic using the repository docs and source. Write a concise Markdown spec or report (including key tradeoffs and open questions) and commit it. Do not change application code.",
+    "maxRounds": 3,
+    "maxMinutes": 15,
+    "maxTokens": 300000
+  }
+]

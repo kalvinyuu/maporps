@@ -1,0 +1,14 @@
+{
+  "env": "router",
+  "contract_version": 1,
+  "obs_dim": 18,
+  "obs_layout": [
+    { "name": "task_onehot", "size": 12 },
+    { "name": "model_pass_rate", "size": 3 },
+    { "name": "model_latency_cost", "size": 3 }
+  ],
+  "agents": ["router"],
+  "heads": { "model": 3 },
+  "mask_keys": ["model"],
+  "max_steps": 1
+}

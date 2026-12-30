@@ -1,0 +1,18 @@
+{
+  "games": 20,
+  "difficulty": "easy",
+  "policyA": {
+    "mean": 7808,
+    "median": 6661,
+    "wins": 20
+  },
+  "policyB": {
+    "mean": 6054,
+    "median": 5329,
+    "wins": 20
+  },
+  "aBeatsB": 14,
+  "bBeatsA": 6,
+  "ties": 0,
+  "exploitabilityCentsBvsA": 925
+}

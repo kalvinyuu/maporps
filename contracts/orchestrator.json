@@ -1,0 +1,18 @@
+{
+  "env": "orchestrator",
+  "contract_version": 1,
+  "obs_dim": 19,
+  "obs_layout": [
+    { "name": "task_kind", "size": 3 },
+    { "name": "worker_pass_rate", "size": 4 },
+    { "name": "worker_latency", "size": 4 },
+    { "name": "worker_cost", "size": 4 },
+    { "name": "risk_flags", "size": 2 },
+    { "name": "budget_left", "size": 1 },
+    { "name": "step_frac", "size": 1 }
+  ],
+  "agents": ["orchestrator"],
+  "heads": { "worker": 4 },
+  "mask_keys": ["worker"],
+  "max_steps": 3
+}

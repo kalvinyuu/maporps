@@ -1,0 +1,11 @@
+{
+  "default": { "inputPerMillion": 0.5, "outputPerMillion": 2 },
+  "providers": {
+    "ollama": { "inputPerMillion": 0, "outputPerMillion": 0 },
+    "mlx-community": { "inputPerMillion": 0, "outputPerMillion": 0 },
+    "local": { "inputPerMillion": 0, "outputPerMillion": 0 }
+  },
+  "models": {
+    "opencode-go/deepseek-v4.1-flash": { "inputPerMillion": 0.27, "outputPerMillion": 1.1 }
+  }
+}

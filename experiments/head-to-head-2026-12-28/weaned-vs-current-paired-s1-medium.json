@@ -1,0 +1,26 @@
+{
+  "seeds": 10,
+  "gamesPerPolicy": 20,
+  "difficulty": "medium",
+  "paired": true,
+  "policyA": {
+    "mean": 5278,
+    "median": 6208,
+    "wins": 17
+  },
+  "policyB": {
+    "mean": 5192,
+    "median": 6568,
+    "wins": 17
+  },
+  "seatCheck": {
+    "aAsLearnerMean": 7352,
+    "aAsExternalMean": 3203,
+    "bAsLearnerMean": 7161,
+    "bAsExternalMean": 3223
+  },
+  "aBeatsB": 10,
+  "bBeatsA": 10,
+  "ties": 0,
+  "meanAdvantageCentsAOverB": 86
+}

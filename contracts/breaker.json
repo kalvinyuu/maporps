@@ -1,0 +1,18 @@
+{
+  "env": "breaker",
+  "contract_version": 2,
+  "obs_dim": 19,
+  "obs_layout": [
+    { "name": "task_onehot", "size": 6 },
+    { "name": "installed_onehot", "size": 4 },
+    { "name": "installed_pass", "size": 2 },
+    { "name": "challenged_mask", "size": 4 },
+    { "name": "step_frac", "size": 1 },
+    { "name": "is_breaker", "size": 1 },
+    { "name": "task_gap_rate", "size": 1 }
+  ],
+  "agents": ["builder", "breaker"],
+  "heads": { "target": 4, "action": 2 },
+  "mask_keys": ["target", "action"],
+  "max_steps": 12
+}

@@ -1,0 +1,13 @@
+{
+  "env": "app",
+  "contract_version": 1,
+  "obs_dim": 5,
+  "obs_layout": [
+    { "name": "op_tried_fraction", "size": 4 },
+    { "name": "step_frac", "size": 1 }
+  ],
+  "agents": ["breaker"],
+  "heads": { "op": 4 },
+  "mask_keys": ["op"],
+  "max_steps": 2
+}

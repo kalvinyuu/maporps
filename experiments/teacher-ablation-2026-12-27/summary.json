@@ -1,0 +1,35 @@
+[
+  {
+    "arm": "scratch",
+    "teacher_w_start": 0.0,
+    "teacher_w_end": 0.0,
+    "worst_median": 0.0,
+    "median_by_difficulty": {
+      "easy": 0,
+      "medium": 0,
+      "hard": 0
+    }
+  },
+  {
+    "arm": "weaned",
+    "teacher_w_start": 0.3,
+    "teacher_w_end": 0.040265,
+    "worst_median": 3010.0,
+    "median_by_difficulty": {
+      "easy": 2572,
+      "medium": 3894,
+      "hard": 3548
+    }
+  },
+  {
+    "arm": "current",
+    "teacher_w_start": 0.3,
+    "teacher_w_end": 0.3,
+    "worst_median": 3886.0,
+    "median_by_difficulty": {
+      "easy": 3165,
+      "medium": 3894,
+      "hard": 3548
+    }
+  }
+]
